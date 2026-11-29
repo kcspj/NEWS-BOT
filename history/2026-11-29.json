@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-29",
+  "title": "☀️ 주말 AI 경제 브리핑",
+  "content": "**■ 시장 요약**\n11월 27일 마감 미국 증시는 나스닥100 2.61%, S&P500 1.60% 상승했습니다. 11월 27일 마감 국내 증시도 코스피 4.34%, 코스닥 8.13% 급등하며 강세였습니다. 11월 28일 마감 미국채10년 금리는 4.94%로 1.82% 상승, 11월 29일 마감 원/달러는 0.72% 하락한 1,333.90원이었습니다.\n\n**■ 핵심 이슈 3가지**\n1.  **글로벌 긴축 가속화:** 12월 연준 금리 인상 불가피 전망 속에 '긴축 도미노' 우려가 확산되고 있습니다.\n2.  **美 가계 주식 자산 역대 최대:** 미국 가계 금융자산의 40%가 주식으로, 향후 증시 하락 시 소비 위축이 우려됩니다.\n3.  **국내 금융상품 규제 강화:** 금감원이 ELS 등 5개 상품에 대해 소비자 위험 경고를 발령하며 금융권 건전성 관리를 강화하고 있습니다.\n\n**■ 미국 증시 영향**\n11월 27일 마감 미국 증시는 12월 금리 인상 가능성에도 나스닥100 2.61% 급등하는 등 기술주 중심의 회복력을 보였습니다. 그러나 높은 가계 주식 비중은 증시 변동성 확대 시 경제 전반의 잠재적 위험 요인입니다.\n\n**■ 한국 증시 영향**\n11월 27일 마감 국내 증시는 코스피 4.34%, 코스닥 8.13% 급등하며 미국 증시 대비 아웃퍼폼했습니다. 11월 29일 마감 원/달러 환율 0.72% 하락이 외국인 수급에 긍정적으로 작용했으나, 미국의 긴축 기조는 향후 부담으로 작용할 수 있습니다.\n\n**■ 관심 업종**\n기술/성장주: 11월 27일 마감 나스닥100 및 코스닥의 급등세를 고려할 때, 단기 투자 매력이 유지될 수 있습니다.\n\n**■ 투자 포인트**\n글로벌 긴축과 가계 자산 쏠림에 따른 잠재적 위험에 대비하며, 단기 급등세보다 펀더멘털이 견고한 기술/성장주에 대한 선별적 접근이 필요합니다. 금리 인상 사이클 속 실적 성장이 기대되는 업종에 주목하십시오.",
+  "market_raw": {
+    "나스닥100": {
+      "close": 26726.39,
+      "pct": 2.61,
+      "date": "11월 27일"
+    },
+    "S&P500": {
+      "close": 7297.49,
+      "pct": 1.6,
+      "date": "11월 27일"
+    },
+    "다우존스": {
+      "close": 50774.94,
+      "pct": 1.18,
+      "date": "11월 27일"
+    },
+    "코스피": {
+      "close": 4915.68,
+      "pct": 4.34,
+      "date": "11월 27일"
+    },
+    "코스닥": {
+      "close": 708.99,
+      "pct": 8.13,
+      "date": "11월 27일"
+    },
+    "원/달러": {
+      "close": 1333.9,
+      "pct": -0.72,
+      "date": "11월 29일"
+    },
+    "달러인덱스": {
+      "close": 104.01,
+      "pct": 0.33,
+      "date": "11월 27일"
+    },
+    "미국채10년": {
+      "close": 4.94,
+      "pct": 1.82,
+      "date": "11월 28일"
+    },
+    "VIX(공포)": {
+      "close": 23.81,
+      "pct": -11.16,
+      "date": "11월 27일"
+    },
+    "금": {
+      "close": 3668.5,
+      "pct": 3.75,
+      "date": "11월 27일"
+    },
+    "WTI유가": {
+      "close": 83.08,
+      "pct": -0.72,
+      "date": "11월 27일"
+    }
+  },
+  "links": [
+    {
+      "title": "ELS, 보험갈아타기...금감원 5개 소비자위험 경고",
+      "url": "https://www.mk.co.kr/news/economy/12221001"
+    },
+    {
+      "title": "간병인보험 ‘쓴 만큼만’ 보장 … 과잉보상 막는다",
+      "url": "https://www.mk.co.kr/news/economy/12221000"
+    },
+    {
+      "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려 - YTN",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SWkRQOFI4QjByNU1OdTN6N3B5WHRfenFrX1JnWW4tR3R1eWVLcVZ1Y1JaZlhQbmZTRFlickoxMDBLMmhLaFJLcGpoa1JUbFlJNGx4LXl6dDdVbkZ3NUQ1RnhIdk0yNHNLa3pMRk1pMA?oc=5"
+    },
+    {
+      "title": "美 가계 금융자산 40%가 미국 주식…AI주 급락에도 증시 떠나지 않았다 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSnR5VGtPTnRFOVh2cHJwN3NNNVVBd1d2aklLX0g3Z1RtSXVfT3F3UkdpeURud05kMm5HSHZtOWdCVW4tcFBJdW9zQndEbFdoYWh2dzN2SjdPT1BFdWQ5X1dTWDVvb2JWTGZHNmtGeGQyQXEyckIybGtGbWZRUF85Y3NBajZfNFpk?oc=5"
+    },
+    {
+      "title": "[기획] \"한은 다음은 연준\"…12월 美 금리인상 예고에 '긴축 도미노' - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sMUcxYllJSkpPNlp5SGxvbkx6UVUteVdwTlhzTmFaYW4tc2lUYzZJVDNhZEJtT211Qk5KbUFkaTZUQWxsb0JmZktLMnVnZ0R1d2FYSnhMSEZxZTBnaWY5cDBYeGc?oc=5"
+    },
+    {
+      "title": "엘-에리언 \"연준, 12월 금리 인상 불가피…50bp 인상은 부적절\" | - 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Cb005MHoxa3RQVUh4TnJSVzA2SHZnZmZlQWttRVlfV2N5RFphV19FWTducVJaUG5NQTFLejJSNFFkUkJDdDVpYXktT2hSRU42T0ppdzJsbzdnTnpCNjRpQTVWdEFaaUJzNG45UHhoSlgyZzVM?oc=5"
+    }
+  ]
+}
