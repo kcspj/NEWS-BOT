@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-30",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 26726.39,
+      "pct": 2.61,
+      "date": "11월 27일"
+    },
+    "S&P500": {
+      "close": 7297.49,
+      "pct": 1.6,
+      "date": "11월 27일"
+    },
+    "다우존스": {
+      "close": 50774.94,
+      "pct": 1.18,
+      "date": "11월 27일"
+    },
+    "코스피": {
+      "close": 5113.7,
+      "pct": 4.03,
+      "date": "11월 27일"
+    },
+    "코스닥": {
+      "close": 733.97,
+      "pct": 3.52,
+      "date": "11월 27일"
+    },
+    "원/달러": {
+      "close": 1334.88,
+      "pct": -0.64,
+      "date": "11월 30일"
+    },
+    "달러인덱스": {
+      "close": 104.17,
+      "pct": 0.15,
+      "date": "11월 30일"
+    },
+    "미국채10년": {
+      "close": 4.94,
+      "pct": 1.82,
+      "date": "11월 28일"
+    },
+    "VIX(공포)": {
+      "close": 23.81,
+      "pct": -11.16,
+      "date": "11월 27일"
+    },
+    "금": {
+      "close": 3692.7,
+      "pct": 1.46,
+      "date": "11월 30일"
+    },
+    "WTI유가": {
+      "close": 83.53,
+      "pct": 0.54,
+      "date": "11월 30일"
+    }
+  },
+  "links": [
+    {
+      "title": "새도약기금, 장기연체 첫 상환능력 심사…2.3조 소각",
+      "url": "https://www.mk.co.kr/news/economy/12221457"
+    },
+    {
+      "title": "“잠자던 카드포인트, 지역사랑상품권으로 바꾸세요”…내년 5월부터 시행",
+      "url": "https://www.mk.co.kr/news/economy/12221444"
+    },
+    {
+      "title": "AI·반도체주 반등에 다시 살아난 미국 증시 - 네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QR29LemJEaGM4eWVPX3ZWZUxRMjNHc1pQTEVQQXRoQ0otSDlqMWdmdkNMQ0xvZGFvcmExTkc5QUNicWtjRWd1RWRmcnlhTHhYZHEzSHVPZ0Q?oc=5"
+    },
+    {
+      "title": "“10달러로 100달러 주식에 투자”…美 주식 토큰, 80%는 ‘잘게 나누기’ - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBTGxzbklTcVZhc1FlVWNyS0xzNmJRLVNlTVZYSGJaUnA0NkZhQ1FLVFBqUkc3V09jR1RLWGNhSkxwMFhBbEo2S3BYU3BlN1ZDckE?oc=5"
+    },
+    {
+      "title": "미국 경제 ‘고성장·고물가’ 동시 압박…연준 금리 인상론 부상 - 뉴스비전e",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQZkNPWkxTNDRGVHVlWFB6VFZiNWlnMWNHbkFLbEdBRWhxOUhwdm5idG1zOGxlQ3Q0THlYbkNxS21wMFduOU9SMlFDYVhULTVvVFcwbV9hbDNtZmhyUDdPbllBTS1VVDg?oc=5"
+    },
+    {
+      "title": "[기획] \"한은 다음은 연준\"…12월 美 금리인상 예고에 '긴축 도미노' - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sMUcxYllJSkpPNlp5SGxvbkx6UVUteVdwTlhzTmFaYW4tc2lUYzZJVDNhZEJtT211Qk5KbUFkaTZUQWxsb0JmZktLMnVnZ0R1d2FYSnhMSEZxZTBnaWY5cDBYeGc?oc=5"
+    }
+  ]
+}
