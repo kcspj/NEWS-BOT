@@ -1,44 +1,44 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "title": "☀️ AI 경제 브리핑",
-  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "content": "발행일: 2026년 12월 01일 (화요일)\n\n■ 시장 요약\n11월 30일 마감 미국 증시는 나스닥100 1.27%, S&P500 0.65% 상승 마감했습니다. 11월 30일 마감 국내 증시는 코스피 1.21% 상승했으나 코스닥은 0.66% 하락하며 혼조세를 보였습니다. 12월 01일 원/달러 환율은 0.40% 하락한 1,326.18원, 달러인덱스는 0.25% 하락한 104.13을 기록하며 달러 약세가 관측됩니다. 12월 01일 VIX(공포) 지수는 3.19% 하락한 21.26으로 시장 불안감이 완화되었습니다.\n\n■ 핵심 이슈 3가지\n1.  **미 연준 12월 FOMC 불확실성**: 물가 부담 지속과 AI 시장 변동성 속, 연준의 12월 FOMC 금리 인상폭 결정에 시장의 이목이 집중되고 있습니다.\n2.  **자동차 업종 판매 호조 지속**: 국내 주요 자동차 브랜드의 특정 모델 판매량이 상위권을 기록했다는 소식에 업종 전반에 대한 기대감이 부각되고 있습니다.\n3.  **AI 시장 내 옥석 가리기**: 11월 30일 미국 기술주 강세에도 불구하고 유럽 대비 AI 관련 시장의 약세가 언급되며, 섹터 내 개별 종목 차별화 가능성이 제기됩니다.\n\n■ 미국 증시 영향\n11월 30일 마감 미국 증시는 나스닥100이 1.27%, S&P500이 0.65% 상승하며 기술주 중심의 반등세를 시현했습니다. 11월 30일 마감 미국채 10년물 금리가 0.26% 하락한 4.92%를 기록하며 투자 심리에 긍정적 영향을 주었습니다. 다만, 12월 FOMC를 앞두고 연준의 통화정책 방향에 대한 경계심이 상존합니다.\n\n■ 한국 증시 영향\n11월 30일 마감 국내 증시 코스피는 1.21% 상승하며 미국 증시의 훈풍을 반영했습니다. 반면 코스닥은 0.66% 하락하며 중소형 기술주 및 성장주에 대한 투자 심리가 일부 위축되었을 가능성이 있습니다. 12월 01일 원/달러 환율이 0.40% 하락하여 외국인 투자 심리에는 긍정적으로 작용할 것으로 예상됩니다.\n\n■ 관심 업종\n**자동차**: 국내 주요 자동차 모델 판매 호조 기사로 견조한 실적 기대감이 지속될 전망입니다.\n**IT/반도체**: 11월 30일 나스닥의 1.27% 상승 및 12월 01일 VIX 지수 3.19% 하락은 IT/반도체 섹터 투자 심리 개선에 기여할 전망입니다.\n\n■ 투자 포인트\n12월 01일 VIX 지수 3.19% 하락 등 시장 전반의 위험 선호 심리 개선에 주목할 필요가 있습니다. 글로벌 달러 약세 기조와 12월 01일 원/달러 환율 0.40% 하락은 외국인 수급에 긍정적 요인입니다. 다만, 12월 FOMC 통화정책 방향과 AI 시장의 개별 종목 차별화 흐름을 예의주시할 필요가 있습니다.",
   "market": {
-    "나스닥100": "26,726.39 ▲2.61%",
-    "S&P500": "7,297.49 ▲1.60%",
-    "다우존스": "50,774.94 ▲1.18%",
-    "코스피": "5,113.70 ▲4.03%",
-    "코스닥": "733.97 ▲3.52%",
-    "원/달러": "1,334.88 ▼0.64%",
-    "달러인덱스": "104.17 ▲0.15%",
-    "미국채10년": "4.94 ▲1.82%",
-    "VIX(공포)": "23.81 ▼11.16%",
-    "금": "3,692.70 ▲1.46%",
-    "WTI유가": "83.53 ▲0.54%"
+    "나스닥100": "27,065.43 ▲1.27%",
+    "S&P500": "7,344.73 ▲0.65%",
+    "다우존스": "50,823.73 ▲0.10%",
+    "코스피": "5,284.58 ▲1.21%",
+    "코스닥": "731.72 ▼0.66%",
+    "원/달러": "1,326.18 ▼0.40%",
+    "달러인덱스": "104.13 ▼0.25%",
+    "미국채10년": "4.92 ▼0.26%",
+    "VIX(공포)": "21.26 ▼3.19%",
+    "금": "3,678.70 ▲0.35%",
+    "WTI유가": "83.48 ▲1.31%"
   },
   "links": [
     {
-      "title": "새도약기금, 장기연체 첫 상환능력 심사…2.3조 소각",
-      "url": "https://www.mk.co.kr/news/economy/12221457"
+      "title": "“아반떼·투싼이 ‘벤츠값’, 누가 사냐” 욕먹었는데…이거 거짓말이지? 판매 1·2위라니 [최기성의 허브車]",
+      "url": "https://www.mk.co.kr/news/business/12223181"
     },
     {
-      "title": "“잠자던 카드포인트, 지역사랑상품권으로 바꾸세요”…내년 5월부터 시행",
-      "url": "https://www.mk.co.kr/news/economy/12221444"
+      "title": "김일성·김정일 생일이 초등학교 학습지에…성남 통일수업 논란",
+      "url": "https://www.mk.co.kr/news/society/12223180"
     },
     {
-      "title": "AI·반도체주 반등에 다시 살아난 미국 증시 - 네이버페이 머니스토리",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QR29LemJEaGM4eWVPX3ZWZUxRMjNHc1pQTEVQQXRoQ0otSDlqMWdmdkNMQ0xvZGFvcmExTkc5QUNicWtjRWd1RWRmcnlhTHhYZHEzSHVPZ0Q?oc=5"
+      "title": "AI 관련 시장 약세 속 유럽 증시, 11월 미국 증시 앞서 - Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aYVZxWDMtX0hsdVoyZThXWTJRczQzd1VNMEZ1RWVSWE1lUngxdGpmd0dQU1lVLXlHRTExcjZuc3lZcnE1TENJMlZ1dVFZdzREQjdTamZkbVRQZDVPRWhfUFh6eDd4ejdwcUZ6VFBZZnQ?oc=5"
     },
     {
-      "title": "“10달러로 100달러 주식에 투자”…美 주식 토큰, 80%는 ‘잘게 나누기’ - 매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBTGxzbklTcVZhc1FlVWNyS0xzNmJRLVNlTVZYSGJaUnA0NkZhQ1FLVFBqUkc3V09jR1RLWGNhSkxwMFhBbEo2S3BYU3BlN1ZDckE?oc=5"
+      "title": "[亞증시-종합] 美증시 훈풍에도 혼조…日·臺↑中·홍콩↓ - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53cHBPWE5FU0tfY0pBRGpIbzkwa2w1NGd4UnpzYTZ1a0ViZlgxSFdsY0lXbElwdElwbXpxSVROUTl0S29YbHpvOEZZNjlvcGx5SjBCNjVaeFBWNjR0Yl9jZHh0N2kwV1Frb05KMWVIRDBFZw?oc=5"
     },
     {
-      "title": "미국 경제 ‘고성장·고물가’ 동시 압박…연준 금리 인상론 부상 - 뉴스비전e",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQZkNPWkxTNDRGVHVlWFB6VFZiNWlnMWNHbkFLbEdBRWhxOUhwdm5idG1zOGxlQ3Q0THlYbkNxS21wMFduOU9SMlFDYVhULTVvVFcwbV9hbDNtZmhyUDdPbllBTS1VVDg?oc=5"
+      "title": "[마켓인사이드] 다시 시작된 연준의 시간…12월 FOMC, 금리 인상폭에 촉각 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUkpRYm9nT1FWdmFLa2tVLU4zYXVHa0l1Ynd2cS1nVTY4NDVldjVrRnZPN0k5SllxMjJvRUdVMXJjQWFXNHR5Q1hNUEthbFBCckdaV0hOR1AzU2QtNHc?oc=5"
     },
     {
-      "title": "[기획] \"한은 다음은 연준\"…12월 美 금리인상 예고에 '긴축 도미노' - 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sMUcxYllJSkpPNlp5SGxvbkx6UVUteVdwTlhzTmFaYW4tc2lUYzZJVDNhZEJtT211Qk5KbUFkaTZUQWxsb0JmZktLMnVnZ0R1d2FYSnhMSEZxZTBnaWY5cDBYeGc?oc=5"
+      "title": "[로드픽] 물가에 발 묶인 美 연준…AI 시장 흔들려도 금리 인상할까 - 뉴스로드",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNWxpM3c0dFBna3RNaHBhVXFDWXBvLXVzRy1uM1RJRXRXZDFlbWViUkM4am43N2RRTXlKWFk1M2YwVklhNjlQdk9mMnNBZVZFWXlqZVFXSWpXSEZXTGpGS2lsNTdnUWRMRzh2TNIBb0FVX3lxTE1yczRpV0UtaDFXZS1LVlJJMGdGWDBFWkNNZEtLVHFXQ0MwRGp4aXVtTi0yY2wwTTZ4bjJqdy1TTC13cThnWHJFbDN3YTVNU0wtUHA3VllMOFoyZk1CSWFKZjdrd1g2QU9iaGtIdkhDWQ?oc=5"
     }
   ],
   "schedule": [
