@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-03",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "안녕하십니까. 리서치센터 수석 애널리스트입니다. 2026년 12월 03일 모닝 브리핑을 전해드립니다.\n\n■ 시장 요약\n12월 02일 마감 미국 증시는 혼조세를 보였습니다. 다우존스는 51,323.28(▲0.76%), S&P500은 7,405.04(▲0.01%)로 상승한 반면, 나스닥100은 27,361.30(▼0.59%)으로 하락했습니다. 12월 02일 마감 국내 증시는 코스피 5,348.86(▲1.22%), 코스닥 732.20(▲0.07%)으로 동반 상승 마감했습니다.\n\n■ 핵심 이슈 3가지\n1. 12월 02일 마감 미국채 10년물 금리 5.07%(▲0.36%) 기록하며 5% 재돌파.\n2. 825조 원 규모의 슈퍼예산 국회 통과 및 미래기금 절충안 합의.\n3. 모건스탠리, 미국 증시의 다음 상승장 진입 전망 및 저점 매수 의견 제시.\n\n■ 미국 증시 영향\n견조한 경제 지표로 인해 연방준비제도의 금리 인상 베팅이 확대되면서 12월 02일 마감 미국채 10년물 금리가 5.07%를 기록했습니다. 이로 인해 성장주 중심의 나스닥100(▼0.59%)은 약세를 보였으나, 다우존스(▲0.76%)는 경기 방어 및 전통주 중심으로 상승 방어력을 보였습니다.\n\n■ 한국 증시 영향\n12월 02일 마감 국내 증시는 코스피가 1.22% 상승하며 강세를 보였습니다. 825조 원 규모의 확장적 슈퍼예산 통과가 내수 경기 부양 기대를 높이며 지수 상승을 견인했습니다. 다만 원/달러 환율은 1,325.92원(▲0.15%)으로 소폭 상승했습니다.\n\n■ 관심 업종\n재정 집행 수혜가 예상되는 인프라 관련 업종 및 정책 예산 배정 업종.\n\n■ 투자 포인트\n미국 국채금리가 5%를 상회함에 따라 금리 변동성에 유의해야 합니다. 국내는 825조 원 슈퍼예산 집행에 따른 정책 수혜주를 중심으로 선별적 접근이 유효합니다.",
+  "market_raw": {
+    "나스닥100": {
+      "close": 27361.3,
+      "pct": -0.59,
+      "date": "12월 02일"
+    },
+    "S&P500": {
+      "close": 7405.04,
+      "pct": 0.01,
+      "date": "12월 02일"
+    },
+    "다우존스": {
+      "close": 51323.28,
+      "pct": 0.76,
+      "date": "12월 02일"
+    },
+    "코스피": {
+      "close": 5348.86,
+      "pct": 1.22,
+      "date": "12월 02일"
+    },
+    "코스닥": {
+      "close": 732.2,
+      "pct": 0.07,
+      "date": "12월 02일"
+    },
+    "원/달러": {
+      "close": 1325.92,
+      "pct": 0.15,
+      "date": "12월 02일"
+    },
+    "달러인덱스": {
+      "close": 104.9,
+      "pct": 0.17,
+      "date": "12월 02일"
+    },
+    "미국채10년": {
+      "close": 5.07,
+      "pct": 0.36,
+      "date": "12월 02일"
+    },
+    "VIX(공포)": {
+      "close": 18.69,
+      "pct": -2.96,
+      "date": "12월 02일"
+    },
+    "금": {
+      "close": 3671.8,
+      "pct": 1.22,
+      "date": "12월 02일"
+    },
+    "WTI유가": {
+      "close": 86.56,
+      "pct": 0.17,
+      "date": "12월 02일"
+    }
+  },
+  "links": [
+    {
+      "title": "일자리 21만개 더 만들고 … 영유아 보육료 6%↑",
+      "url": "https://www.mk.co.kr/news/economy/12224529"
+    },
+    {
+      "title": "825조 슈퍼예산 통과…미래기금 절충",
+      "url": "https://www.mk.co.kr/news/politics/12224526"
+    },
+    {
+      "title": "12월 2일(수) 오전 브리핑(미국 증시) - 데일리바이트(DAILY BYTE)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRDF0NW1ZVEl5aVJORlFoZVJVbWZVNXR2b1UwaGxKZnFPUEgzam1EQW45bmJkcE9uNTZDRnNseFRfVWtydklWYWFNc2ZQbHg0bUNmNXhUaW5rMDZNZmRyR1ZVdG1FbUtOUGhfcjZfTE1MVTFvOXdkTTVIbFYwaEU2VERB?oc=5"
+    },
+    {
+      "title": "모건스탠리 “미국 증시, 다음 상승장 시작…저점 매수할 때” - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wWTdjamxIRnR5VHdTZFN0blVpZklfTUt3NnlJanFfOUtnOGwyMHFhc3E4UFhfcFN6ZXMxM0ZVVlRBNzBod0FubkVVVGJmdlpYMWdVc3RvOXhRcnc?oc=5"
+    },
+    {
+      "title": "미 10년물 금리 5% 재돌파…견조한 경제에 연준 인상 베팅 확대 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12SnVXN3BYSDBod2tjQ2xEeFdUSUpYVUtPS1UxV0ZaVmhnMVVKMUpZTmlZTDBRb3FUY0NFbmF1blhhdUtacW5JZk1sUzZsaGl0eElXTEtmdEsxX3BS?oc=5"
+    },
+    {
+      "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRXhzc2Zqb0NxbXNUcUh5dmpBbFcyT2RXZE1Ob2dEVGtzRFV2TjlRMXZUUmpBWVdiZzVaaS1ndV9PWXhyUG9hNlBXY0VRZldQUzRPRi00TERpZw?oc=5"
+    }
+  ]
+}
