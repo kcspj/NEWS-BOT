@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "title": "☀️ AI 경제 브리핑",
-  "content": "■ 시장 요약\n12월 03일 마감 미국 증시는 혼조세를 보였습니다. 나스닥100은 27,610.99(▲0.89%), S&P500은 7,405.98(▲0.06%), 다우존스는 51,156.87(▼0.20%)로 마감했습니다. 12월 03일 마감 국내 증시는 코스피 5,518.27(▲3.17%), 코스닥 756.13(▲3.27%)으로 강세 마감했습니다. 원/달러 환율은 1,318.06원(▼0.71%)을 기록했습니다.\n\n■ 핵심 이슈 3가지\n1. 미국 10년물 국채금리 5.08% 기록, 연준 추가 인상 베팅 확대\n2. 김정은 북한 국무위원장 국빈 방중 완료 및 4일 새벽 귀국\n3. 한미 '제3자 개입 대응반' 운영을 통한 중·러 개입 대비 체계 구축\n\n■ 미국 증시 영향\n미국 10년물 금리가 5.08%로 5%를 재돌파하며 고용보고서와 연준 결정을 앞둔 관망세가 짙어졌습니다. 금리 상승 압력 속에서 다우존스(▼0.20%)는 하락했으나 나스닥100(▲0.89%)은 기술주 중심의 매수세로 상승 마감했습니다.\n\n■ 한국 증시 영향\n12월 03일 국내 증시는 코스피(▲3.17%)와 코스닥(▲3.27%) 모두 큰 폭으로 상승했습니다. 원/달러 환율은 1,318.06원(▼0.71%)으로 하락하며 외국인 수급 환경에 우호적인 조건을 형성했습니다.\n\n■ 관심 업종\nAI 기반 증권 MTS 솔루션 관련주, 24시간 미국 증시 거래 인프라 관련 증권주\n\n■ 투자 포인트\n미 10년물 금리가 5.08%로 고공행진하는 가운데 연준의 통화정책 불확실성이 상존합니다. 국내 증시는 환율 하락(1,318.06원)과 지수 급등세에 발맞춰 증권 및 24시간 거래 인프라 관련 종목 중심으로 변동성 대응이 필요합니다.",
+  "content": "**[리서치센터 모닝 브리핑] 2026년 12월 04일 (금요일)**\n\n**■ 시장 요약**\n12월 03일 마감 미국 증시는 나스닥100(27,610.99, ▲0.89%)과 S&P500(7,405.98, ▲0.06%)이 상승한 반면, 다우존스(51,156.87, ▼0.20%)는 하락했습니다. 같은 날 12월 03일 마감 국내 증시는 코스피(5,241.55, ▼5.01%)와 코스닥(711.39, ▼5.92%) 모두 급락했습니다. 12월 04일 마감 원/달러 환율은 1,322.69원(▼0.22%)을 기록했습니다.\n\n**■ 핵심 이슈 3가지**\n1. OECD, AI 성장 동력 반영해 내년 세계 경제 성장률 3.3% 전망\n2. 트럼프 미국 대통령, 워시 연준 의장에게 기준금리 인하 압박 지속\n3. 국내 증시 급락에 따른 시장 변동성 확대 및 향후 전망 우려\n\n**■ 미국 증시 영향**\n12월 03일 마감 미국 증시에서 기술주 중심의 나스닥100이 0.89% 상승하며 견조한 흐름을 보였습니다. 12월 04일 마감 VIX 공포지수는 20.47로 10.89% 급등하여 시장 경계감이 유지되고 있습니다.\n\n**■ 한국 증시 영향**\n12월 03일 마감 국내 증시는 코스피가 5.01%, 코스닥이 5.92% 급락하며 큰 폭의 조정을 받았습니다. 해외 ETF 자금 유출입 우려와 함께 변동성이 확대된 상태입니다.\n\n**■ 관심 업종**\n- AI 및 반도체 관련주\n- 수출입 및 환율 변동 수혜 업종\n\n**■ 투자 포인트**\n12월 04일 마감 VIX 지수가 20.47로 상승한 만큼, 지수 하방 경직성을 확인하며 리스크 관리에 집중해야 합니다. 글로벌 AI 성장성(OECD 3.3% 전망)과 연준의 통화 정책 변화를 모니터링하며 보수적인 접근이 유효합니다.",
   "market_raw": {
     "나스닥100": {
       "close": 27610.99,
@@ -19,70 +19,70 @@
       "date": "12월 03일"
     },
     "코스피": {
-      "close": 5518.27,
-      "pct": 3.17,
+      "close": 5241.55,
+      "pct": -5.01,
       "date": "12월 03일"
     },
     "코스닥": {
-      "close": 756.13,
-      "pct": 3.27,
+      "close": 711.39,
+      "pct": -5.92,
       "date": "12월 03일"
     },
     "원/달러": {
-      "close": 1318.06,
-      "pct": -0.71,
-      "date": "12월 03일"
+      "close": 1322.69,
+      "pct": -0.22,
+      "date": "12월 04일"
     },
     "달러인덱스": {
-      "close": 105.06,
-      "pct": 0.21,
-      "date": "12월 03일"
+      "close": 105.31,
+      "pct": 0.25,
+      "date": "12월 04일"
     },
     "미국채10년": {
       "close": 5.08,
-      "pct": -0.0,
+      "pct": 0.0,
       "date": "12월 03일"
     },
     "VIX(공포)": {
-      "close": 18.36,
-      "pct": -0.11,
-      "date": "12월 03일"
+      "close": 20.47,
+      "pct": 10.89,
+      "date": "12월 04일"
     },
     "금": {
-      "close": 3766.6,
-      "pct": 2.37,
-      "date": "12월 03일"
+      "close": 3666.6,
+      "pct": -2.77,
+      "date": "12월 04일"
     },
     "WTI유가": {
-      "close": 84.25,
-      "pct": -3.15,
-      "date": "12월 03일"
+      "close": 82.55,
+      "pct": -2.15,
+      "date": "12월 04일"
     }
   },
   "links": [
     {
-      "title": "[속보] 김정은, 국빈 방중 마치고 4일 새벽 귀국",
-      "url": "https://www.mk.co.kr/news/politics/12225776"
+      "title": "‘부산 토종 기업’ 라이브엑스, 중기부 장관상 수상…지역 창업 발전 기여",
+      "url": "https://www.mk.co.kr/news/business/12226517"
     },
     {
-      "title": "\"한반도 분쟁때 중·러 개입 대비 … 한미 '제3자 개입 대응반' 운영\"",
-      "url": "https://www.mk.co.kr/news/politics/12225680"
+      "title": "AI가 떠받치는 세계 경제…OECD, 내년 성장률 3.3% 전망",
+      "url": "https://www.mk.co.kr/news/world/12226515"
     },
     {
-      "title": "씽크풀, 미국 증시 '왜 움직이나' AI로 한눈에… 증권사 MTS 공급 확대 - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vVXo5RGRFOExRcWJqei1NX01jZ3AtYUo4WHN6NGh5ZUdtUmpQX2hTQ1cxSkF4Tl9DR3ZtbFZ2by1iVHpPU3Y4elItNnJlUQ?oc=5"
+      "title": "삼전닉스 ETF, 해외서 쏟아지지만 … 韓 증시엔 '양날의 검' - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oYXVjSmRLRHdFNTJVSjRlTkVxcFRFTHNxbFBEOXZDdHM2eTNwZk5zaEJOZy04SXJLRmFXNU1lSm1ROF91cDRYelpZQ09jNDZIa3c?oc=5"
     },
     {
-      "title": "잠들지 않는 미국 증시…국내서도 24시간 거래 열린다 - 이코노미스트",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xUkF5SFIzV21ka0kwUi1GQ1k3aVBFS0w3bU94WW5zNDBUVjRmYlk4dXdCUllyeGNIOEZhaXhRVGlaNHVNa044MC0zUDlqdGFzdVB0dWxHWW93OUZacDE2dnRR?oc=5"
+      "title": "갑작스런 국내증시, 미국증시 급락 : 다시 하락장이 시작되는 걸까? 향후 전망 - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1hSRTZOUEg1c1ZRX0RQX3VaM0VfSUhyZmE3ZnJjOU93ZEI0Z0FYNUNoRThWUzFXbUtWSU5vWGUyVHNTQ1JIOWVXR2RSQU1hUndGTG5pd0xCYXFrRWl4QVV0MlpaV3BCU2ZtWGdkSk9WM3U5TmlsX0RmTTRRay1mMGZ6QQ?oc=5"
     },
     {
-      "title": "미 10년물 금리 5% 재돌파…견조한 경제에 연준 인상 베팅 확대 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12SnVXN3BYSDBod2tjQ2xEeFdUSUpYVUtPS1UxV0ZaVmhnMVVKMUpZTmlZTDBRb3FUY0NFbmF1blhhdUtacW5JZk1sUzZsaGl0eElXTEtmdEsxX3BS?oc=5"
+      "title": "트럼프, 워시 연준 의장에 기준금리 인하 압박…“경제 호황에도 금리 내려야” - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oejg3R2REYXNET3hua242dnpaWXpQMF9Mc290dm1EcVhWMV9UTWhnNFp2MnhORGpHR2JSOHdwV09md2tqOUpsVUtyamNLZERQNlV6UnJSZ3fSAVRBVV95cUxNTFhLbmhEc3E4WVk5MlZRMThlWUt2TkttX1hxa29uaXdPVFVseGgtalE1RDViZmpSQVhLQ1hZS2dYR0FTdDFLTEFkbkFHVUlkUWs1TVA?oc=5"
     },
     {
-      "title": "美 국채금리 혼조…고용보고서·연준 금리 결정 앞두고 관망 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NNVltQzVQVVYtOWtwaWtQQi1mT3JXSkE4REhraW5KNU1KMzFzTzBnTEtfUC1wdDJyM2V2Y1VORThVVUk1ZEFySVhCLXhmVnQ5VFFKYUpWN1Z6bU5XQk5lNENOVFRpWm8?oc=5"
+      "title": "트럼프 \"워시 연준 의장과 통화…美 경제 강한 만큼 금리 내려야\" - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JT3AxNUFRbU9od0MtbzY1bC0yMVdSa25aQzlWbEFDWkVNVV9vODdzc0lWWUFGazQ0Y0luWnJNaUktSW1NU1N0LVVDYl9BeEZwd2ZEc25FdE8?oc=5"
     }
   ]
 }
