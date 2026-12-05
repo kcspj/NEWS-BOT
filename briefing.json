@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-04",
-  "title": "☀️ AI 경제 브리핑",
-  "content": "**[리서치센터 모닝 브리핑] 2026년 12월 04일 (금요일)**\n\n**■ 시장 요약**\n12월 03일 마감 미국 증시는 나스닥100(27,610.99, ▲0.89%)과 S&P500(7,405.98, ▲0.06%)이 상승한 반면, 다우존스(51,156.87, ▼0.20%)는 하락했습니다. 같은 날 12월 03일 마감 국내 증시는 코스피(5,241.55, ▼5.01%)와 코스닥(711.39, ▼5.92%) 모두 급락했습니다. 12월 04일 마감 원/달러 환율은 1,322.69원(▼0.22%)을 기록했습니다.\n\n**■ 핵심 이슈 3가지**\n1. OECD, AI 성장 동력 반영해 내년 세계 경제 성장률 3.3% 전망\n2. 트럼프 미국 대통령, 워시 연준 의장에게 기준금리 인하 압박 지속\n3. 국내 증시 급락에 따른 시장 변동성 확대 및 향후 전망 우려\n\n**■ 미국 증시 영향**\n12월 03일 마감 미국 증시에서 기술주 중심의 나스닥100이 0.89% 상승하며 견조한 흐름을 보였습니다. 12월 04일 마감 VIX 공포지수는 20.47로 10.89% 급등하여 시장 경계감이 유지되고 있습니다.\n\n**■ 한국 증시 영향**\n12월 03일 마감 국내 증시는 코스피가 5.01%, 코스닥이 5.92% 급락하며 큰 폭의 조정을 받았습니다. 해외 ETF 자금 유출입 우려와 함께 변동성이 확대된 상태입니다.\n\n**■ 관심 업종**\n- AI 및 반도체 관련주\n- 수출입 및 환율 변동 수혜 업종\n\n**■ 투자 포인트**\n12월 04일 마감 VIX 지수가 20.47로 상승한 만큼, 지수 하방 경직성을 확인하며 리스크 관리에 집중해야 합니다. 글로벌 AI 성장성(OECD 3.3% 전망)과 연준의 통화 정책 변화를 모니터링하며 보수적인 접근이 유효합니다.",
+  "date": "2026-12-05",
+  "title": "☀️ 주말 AI 경제 브리핑",
+  "content": "■ 시장 요약\n12월 04일 마감 미국 증시는 S&P500이 7,297.07(▼1.47%), 나스닥100이 26,895.39(▼2.59%), 다우존스가 50,760.79(▼0.77%)로 일제히 하락 마감했습니다. 12월 04일 마감 국내 증시는 코스피 5,241.55(▼5.01%), 코스닥 711.39(▼5.92%)로 급락했으며, 12월 05일 마감 원/달러 환율은 1,322.70원(▲0.48%)을 기록했습니다. 12월 04일 마감 VIX 지수는 21.67(▲17.39%)로 치솟았습니다.\n\n■ 핵심 이슈 3가지\n1. 미국 증시 23시간 거래 체제 도입 (6일 야간거래 및 7일 한국 낮 시간대 나스닥 거래 시작)\n2. 트럼프 전 대통령의 연준 금리 인하 압박 및 20% 경제성장률 언급\n3. 세계식량가격 두 달 연속 하락 (설탕값 9.7% 하락 등 인플레이션 압력 완화 요인)\n\n■ 미국 증시 영향\n12월 04일 마감 미국 증시의 급락과 VIX 지수의 급등(21.67, ▲17.39%)은 시장 변동성 확대와 위험관리 필요성을 시사합니다. 향후 6일부터 도입되는 야간거래 및 7일부터 시작되는 한국 낮 시간대 나스닥 거래는 수급 분산 및 유동성 변화를 가져올 수 있습니다.\n\n■ 한국 증시 영향\n12월 04일 마감 국내 증시는 코스피(▼5.01%)와 코스닥(▼5.92%) 모두 큰 폭으로 조정을 받았고, 12월 05일 마감 원/달러 환율은 1,322.70원(▲0.48%)으로 상승했습니다. 글로벌 증시 변동성과 환율 상승이 복합적으로 작용하며 투자심리가 위축된 상태입니다.\n\n■ 관심 업종\n방어주 및 변동성 대응 관련 업종, 글로벌 증시 거래 제도 개편에 따른 증권주\n\n■ 투자 포인트\n12월 04일 마감 미국 증시와 국내 증시의 동반 하락 및 VIX 지수 상승(21.67)에 따른 리스크 관리 집중. 7일부터 시행되는 한국 낮 시간대 미국 주식 거래 환경 변화에 따른 증권사 플랫폼 경쟁력 점검 필요.",
   "market": {
-    "나스닥100": "27,610.99 ▲0.89%",
-    "S&P500": "7,405.98 ▲0.06%",
-    "다우존스": "51,156.87 ▼0.20%",
+    "나스닥100": "26,895.39 ▼2.59%",
+    "S&P500": "7,297.07 ▼1.47%",
+    "다우존스": "50,760.79 ▼0.77%",
     "코스피": "5,241.55 ▼5.01%",
     "코스닥": "711.39 ▼5.92%",
-    "원/달러": "1,322.69 ▼0.22%",
-    "달러인덱스": "105.31 ▲0.25%",
-    "미국채10년": "5.08 ━0.00%",
-    "VIX(공포)": "20.47 ▲10.89%",
-    "금": "3,666.60 ▼2.77%",
-    "WTI유가": "82.55 ▼2.15%"
+    "원/달러": "1,322.70 ▲0.48%",
+    "달러인덱스": "104.90 ▼0.13%",
+    "미국채10년": "5.02 ▼1.06%",
+    "VIX(공포)": "21.67 ▲17.39%",
+    "금": "3,783.30 ▲0.33%",
+    "WTI유가": "83.15 ▼1.43%"
   },
   "links": [
     {
-      "title": "‘부산 토종 기업’ 라이브엑스, 중기부 장관상 수상…지역 창업 발전 기여",
-      "url": "https://www.mk.co.kr/news/business/12226517"
+      "title": "설탕값 9.7% 내렸다…세계식량가격 두 달 연속 하락",
+      "url": "https://www.mk.co.kr/news/world/12226884"
     },
     {
-      "title": "AI가 떠받치는 세계 경제…OECD, 내년 성장률 3.3% 전망",
-      "url": "https://www.mk.co.kr/news/world/12226515"
+      "title": "100억 빚진 백수련, 심경 토로 “나문희·김영옥 돈도 못 갚아 죄송”",
+      "url": "https://www.mk.co.kr/news/society/12226881"
     },
     {
-      "title": "삼전닉스 ETF, 해외서 쏟아지지만 … 韓 증시엔 '양날의 검' - 매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oYXVjSmRLRHdFNTJVSjRlTkVxcFRFTHNxbFBEOXZDdHM2eTNwZk5zaEJOZy04SXJLRmFXNU1lSm1ROF91cDRYelpZQ09jNDZIa3c?oc=5"
+      "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5"
     },
     {
-      "title": "갑작스런 국내증시, 미국증시 급락 : 다시 하락장이 시작되는 걸까? 향후 전망 - 네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1hSRTZOUEg1c1ZRX0RQX3VaM0VfSUhyZmE3ZnJjOU93ZEI0Z0FYNUNoRThWUzFXbUtWSU5vWGUyVHNTQ1JIOWVXR2RSQU1hUndGTG5pd0xCYXFrRWl4QVV0MlpaV3BCU2ZtWGdkSk9WM3U5TmlsX0RmTTRRay1mMGZ6QQ?oc=5"
+      "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5"
     },
     {
-      "title": "트럼프, 워시 연준 의장에 기준금리 인하 압박…“경제 호황에도 금리 내려야” - 세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oejg3R2REYXNET3hua242dnpaWXpQMF9Mc290dm1EcVhWMV9UTWhnNFp2MnhORGpHR2JSOHdwV09md2tqOUpsVUtyamNLZERQNlV6UnJSZ3fSAVRBVV95cUxNTFhLbmhEc3E4WVk5MlZRMThlWUt2TkttX1hxa29uaXdPVFVseGgtalE1RDViZmpSQVhLQ1hZS2dYR0FTdDFLTEFkbkFHVUlkUWs1TVA?oc=5"
+      "title": "트럼프 \"연준, 금리 내려야…경제성장률 20%도 가능\" - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15dDk5eVBDMFlTcVBCdWVCRjNvaEVYZkM2NGlMR2djYmtWR1J6ZC1xM0NJUUQ3WnJVbGZDUkRqOEFMNkJkbXVhaEFnbmxWOWV0U2ZwTVRkWUxXWVlGbmh0VnpPYU1NUTg?oc=5"
     },
     {
-      "title": "트럼프 \"워시 연준 의장과 통화…美 경제 강한 만큼 금리 내려야\" - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JT3AxNUFRbU9od0MtbzY1bC0yMVdSa25aQzlWbEFDWkVNVV9vODdzc0lWWUFGazQ0Y0luWnJNaUktSW1NU1N0LVVDYl9BeEZwd2ZEc25FdE8?oc=5"
+      "title": "경상수지 흑자 신기록 이어질까… 美 연준 금리 인상도 주목 - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KekdaZm54SG5PZy0yMDJkc2pGbmFqS0RVeXlrWmRkd0N1ZzBGRzdtU1NfUHVhSkdRWnZicFNtUGpyMjQ2THZ2bzd6cHUxX1RSb3JITWh0ZkQ0M3hvUlpTb2hHbmhxZExiV2c?oc=5"
     }
   ],
   "schedule": [
     {
       "time": "종일",
-      "name": "야간선물지수,나스닥선물지수 매일점검,거래량"
+      "name": "4분기 이후 새로운 랠리가능성"
     },
     {
       "time": "종일",
-      "name": "4분기 이후 새로운 랠리가능성"
+      "name": "야간선물지수,나스닥선물지수 매일점검,거래량"
     }
   ]
 }
