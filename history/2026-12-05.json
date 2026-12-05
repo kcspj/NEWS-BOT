@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-05",
+  "title": "☀️ 주말 AI 경제 브리핑",
+  "content": "■ 시장 요약\n12월 04일 마감 미국 증시는 S&P500이 7,297.07(▼1.47%), 나스닥100이 26,895.39(▼2.59%), 다우존스가 50,760.79(▼0.77%)로 일제히 하락 마감했습니다. 12월 04일 마감 국내 증시는 코스피 5,241.55(▼5.01%), 코스닥 711.39(▼5.92%)로 급락했으며, 12월 05일 마감 원/달러 환율은 1,322.70원(▲0.48%)을 기록했습니다. 12월 04일 마감 VIX 지수는 21.67(▲17.39%)로 치솟았습니다.\n\n■ 핵심 이슈 3가지\n1. 미국 증시 23시간 거래 체제 도입 (6일 야간거래 및 7일 한국 낮 시간대 나스닥 거래 시작)\n2. 트럼프 전 대통령의 연준 금리 인하 압박 및 20% 경제성장률 언급\n3. 세계식량가격 두 달 연속 하락 (설탕값 9.7% 하락 등 인플레이션 압력 완화 요인)\n\n■ 미국 증시 영향\n12월 04일 마감 미국 증시의 급락과 VIX 지수의 급등(21.67, ▲17.39%)은 시장 변동성 확대와 위험관리 필요성을 시사합니다. 향후 6일부터 도입되는 야간거래 및 7일부터 시작되는 한국 낮 시간대 나스닥 거래는 수급 분산 및 유동성 변화를 가져올 수 있습니다.\n\n■ 한국 증시 영향\n12월 04일 마감 국내 증시는 코스피(▼5.01%)와 코스닥(▼5.92%) 모두 큰 폭으로 조정을 받았고, 12월 05일 마감 원/달러 환율은 1,322.70원(▲0.48%)으로 상승했습니다. 글로벌 증시 변동성과 환율 상승이 복합적으로 작용하며 투자심리가 위축된 상태입니다.\n\n■ 관심 업종\n방어주 및 변동성 대응 관련 업종, 글로벌 증시 거래 제도 개편에 따른 증권주\n\n■ 투자 포인트\n12월 04일 마감 미국 증시와 국내 증시의 동반 하락 및 VIX 지수 상승(21.67)에 따른 리스크 관리 집중. 7일부터 시행되는 한국 낮 시간대 미국 주식 거래 환경 변화에 따른 증권사 플랫폼 경쟁력 점검 필요.",
+  "market_raw": {
+    "나스닥100": {
+      "close": 26895.39,
+      "pct": -2.59,
+      "date": "12월 04일"
+    },
+    "S&P500": {
+      "close": 7297.07,
+      "pct": -1.47,
+      "date": "12월 04일"
+    },
+    "다우존스": {
+      "close": 50760.79,
+      "pct": -0.77,
+      "date": "12월 04일"
+    },
+    "코스피": {
+      "close": 5241.55,
+      "pct": -5.01,
+      "date": "12월 04일"
+    },
+    "코스닥": {
+      "close": 711.39,
+      "pct": -5.92,
+      "date": "12월 04일"
+    },
+    "원/달러": {
+      "close": 1322.7,
+      "pct": 0.48,
+      "date": "12월 05일"
+    },
+    "달러인덱스": {
+      "close": 104.9,
+      "pct": -0.13,
+      "date": "12월 04일"
+    },
+    "미국채10년": {
+      "close": 5.02,
+      "pct": -1.06,
+      "date": "12월 04일"
+    },
+    "VIX(공포)": {
+      "close": 21.67,
+      "pct": 17.39,
+      "date": "12월 04일"
+    },
+    "금": {
+      "close": 3783.3,
+      "pct": 0.33,
+      "date": "12월 04일"
+    },
+    "WTI유가": {
+      "close": 83.15,
+      "pct": -1.43,
+      "date": "12월 04일"
+    }
+  },
+  "links": [
+    {
+      "title": "설탕값 9.7% 내렸다…세계식량가격 두 달 연속 하락",
+      "url": "https://www.mk.co.kr/news/world/12226884"
+    },
+    {
+      "title": "100억 빚진 백수련, 심경 토로 “나문희·김영옥 돈도 못 갚아 죄송”",
+      "url": "https://www.mk.co.kr/news/society/12226881"
+    },
+    {
+      "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5"
+    },
+    {
+      "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5"
+    },
+    {
+      "title": "트럼프 \"연준, 금리 내려야…경제성장률 20%도 가능\" - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15dDk5eVBDMFlTcVBCdWVCRjNvaEVYZkM2NGlMR2djYmtWR1J6ZC1xM0NJUUQ3WnJVbGZDUkRqOEFMNkJkbXVhaEFnbmxWOWV0U2ZwTVRkWUxXWVlGbmh0VnpPYU1NUTg?oc=5"
+    },
+    {
+      "title": "경상수지 흑자 신기록 이어질까… 美 연준 금리 인상도 주목 - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KekdaZm54SG5PZy0yMDJkc2pGbmFqS0RVeXlrWmRkd0N1ZzBGRzdtU1NfUHVhSkdRWnZicFNtUGpyMjQ2THZ2bzd6cHUxX1RSb3JITWh0ZkQ0M3hvUlpTb2hHbmhxZExiV2c?oc=5"
+    }
+  ]
+}
