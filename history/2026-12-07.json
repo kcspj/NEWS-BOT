@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-07",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "안녕하십니까. 리서치센터 수석 애널리스트입니다. 2026년 12월 07일 (월요일) 모닝 브리핑을 전해드립니다.\n\n■ 시장 요약\n12월 04일 마감 미국 증시는 기술주 중심의 매물 출회로 나스닥100이 26,895.39(▼2.59%), S&P500이 7,297.07(▼1.47%), 다우존스가 50,760.79(▼0.77%) 하락 마감했습니다. 반면 12월 04일 마감 국내 증시는 코스피가 5,261.69(▲0.38%), 코스닥이 711.39(━0.00%)로 강보합 마감했습니다. 12월 07일 마감 원/달러 환율은 1,316.18원(▼0.02%)을 기록했습니다.\n\n■ 핵심 이슈 3가지\n1. 12월 04일 마감 나스닥100 급락과 VIX 공포지수 상승(21.67, ▲17.39%)\n2. 트럼프 대통령의 연준 금리 대폭 인하 압박 발언\n3. 미국 증시의 23시간 거래 시대 개막 및 월가의 반응\n\n■ 미국 증시 영향\n12월 04일 마감 기준 주요 지수는 빅테크 중심의 차익실현 매물로 큰 폭 조정을 받았습니다. 미국채 10년물 금리는 5.02%(▼1.06%)로 소폭 하락했으나, VIX 지수가 17.39% 급등하여 시장 변동성이 확대되었습니다.\n\n■ 한국 증시 영향\n12월 04일 마감 국내 증시는 미국 증시의 악재에도 불구하고 코스피가 상승 출발하며 상대적 견조함을 보였습니다. 12월 07일 마감 원/달러 환율은 1,316.18원으로 안정세를 유지했습니다.\n\n■ 관심 업종\n- 대형 반도체 및 지수 방어용 대형주\n- 환율 안정세 연동 수출주\n\n■ 투자 포인트\n12월 04일 마감 미국 증시의 급락에 따른 단기 변동성 확대에 유의하되, 12월 04일 마감 국내 증시의 차별화 흐름과 12월 07일 마감 환율 안정세를 고려한 선별적 접근이 필요합니다.",
+  "market_raw": {
+    "나스닥100": {
+      "close": 26895.39,
+      "pct": -2.59,
+      "date": "12월 04일"
+    },
+    "S&P500": {
+      "close": 7297.07,
+      "pct": -1.47,
+      "date": "12월 04일"
+    },
+    "다우존스": {
+      "close": 50760.79,
+      "pct": -0.77,
+      "date": "12월 04일"
+    },
+    "코스피": {
+      "close": 5261.69,
+      "pct": 0.38,
+      "date": "12월 04일"
+    },
+    "코스닥": {
+      "close": 711.39,
+      "pct": 0.0,
+      "date": "12월 04일"
+    },
+    "원/달러": {
+      "close": 1316.18,
+      "pct": -0.02,
+      "date": "12월 07일"
+    },
+    "달러인덱스": {
+      "close": 105.04,
+      "pct": 0.13,
+      "date": "12월 07일"
+    },
+    "미국채10년": {
+      "close": 5.02,
+      "pct": -1.06,
+      "date": "12월 04일"
+    },
+    "VIX(공포)": {
+      "close": 21.67,
+      "pct": 17.39,
+      "date": "12월 04일"
+    },
+    "금": {
+      "close": 3795.1,
+      "pct": 0.31,
+      "date": "12월 07일"
+    },
+    "WTI유가": {
+      "close": 84.17,
+      "pct": 1.23,
+      "date": "12월 07일"
+    }
+  },
+  "links": [
+    {
+      "title": "[100세시대 생애설계] 생애주기 단계 중•장년기 재무관리와 일의 재설계",
+      "url": "https://www.mk.co.kr/news/society/12227654"
+    },
+    {
+      "title": "[매경경영지원본부 칼럼] 미래 경쟁력을 위한 핵심인재 선발, 누구를 어떻게 육성할 것인가?",
+      "url": "https://www.mk.co.kr/news/business/12227650"
+    },
+    {
+      "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3VuWl92aU02M1VCSjdtUlJMNGtkRi14Sm9SMjM0NjEzdnltRmpZT2lsa3hXeG9Mb2lhbzM2VGFiZk5reHNVeW9KU3B5SEs5R0R4bC1QSHhkY19FVGNWOUJ0WEZoWFhmaVY0b2I3b0xyeTlyenpiU1dKV205bWtINXRpZGNzSlZrSURJNUg2ZDhJdDB4U2I5bVJscXBiUQ?oc=5"
+    },
+    {
+      "title": "미국 증시 악재에도 코스피·코스닥 상승 출발 - YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YdG54eEx4cm50dGlMYmxSM09vX0s2VlNQYk95cmhDVER5YWZDOHZOVFBjTG9YTXI5YWhRTHpzbkJITDgwc2N4UnVmWVFYdHEzbDUwOHlaMGI0SU9SdWc?oc=5"
+    },
+    {
+      "title": "트럼프 “금리 너무 높은 건 연준 잘못…대폭 인하 필요” - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LQzZkQTE4aERXNm1qZEVkUzJBeDBhRi1EVFNqUk9BelJ2NGMxNzZ4NmF2MThCR0h4THUtakRKalFRTHk3WG5EbllLdDl1ampDWmc?oc=5"
+    },
+    {
+      "title": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SS3pqZnh3X3d6LWMxUjhKSW9oMWxJSF94SmtILXpSZ2ZQcGl6Z092aWpEVDBGR1E0YXRaSEM1VHFzeklNd3ZDYnN1UXk5eDNwT1ByMjZqN19yZw?oc=5"
+    }
+  ]
+}
