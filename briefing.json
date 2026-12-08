@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "title": "☀️ AI 경제 브리핑",
-  "content": "안녕하십니까. 리서치센터 수석 애널리스트입니다. 2026년 12월 07일 (월요일) 모닝 브리핑을 전해드립니다.\n\n■ 시장 요약\n12월 04일 마감 미국 증시는 기술주 중심의 매물 출회로 나스닥100이 26,895.39(▼2.59%), S&P500이 7,297.07(▼1.47%), 다우존스가 50,760.79(▼0.77%) 하락 마감했습니다. 반면 12월 04일 마감 국내 증시는 코스피가 5,261.69(▲0.38%), 코스닥이 711.39(━0.00%)로 강보합 마감했습니다. 12월 07일 마감 원/달러 환율은 1,316.18원(▼0.02%)을 기록했습니다.\n\n■ 핵심 이슈 3가지\n1. 12월 04일 마감 나스닥100 급락과 VIX 공포지수 상승(21.67, ▲17.39%)\n2. 트럼프 대통령의 연준 금리 대폭 인하 압박 발언\n3. 미국 증시의 23시간 거래 시대 개막 및 월가의 반응\n\n■ 미국 증시 영향\n12월 04일 마감 기준 주요 지수는 빅테크 중심의 차익실현 매물로 큰 폭 조정을 받았습니다. 미국채 10년물 금리는 5.02%(▼1.06%)로 소폭 하락했으나, VIX 지수가 17.39% 급등하여 시장 변동성이 확대되었습니다.\n\n■ 한국 증시 영향\n12월 04일 마감 국내 증시는 미국 증시의 악재에도 불구하고 코스피가 상승 출발하며 상대적 견조함을 보였습니다. 12월 07일 마감 원/달러 환율은 1,316.18원으로 안정세를 유지했습니다.\n\n■ 관심 업종\n- 대형 반도체 및 지수 방어용 대형주\n- 환율 안정세 연동 수출주\n\n■ 투자 포인트\n12월 04일 마감 미국 증시의 급락에 따른 단기 변동성 확대에 유의하되, 12월 04일 마감 국내 증시의 차별화 흐름과 12월 07일 마감 환율 안정세를 고려한 선별적 접근이 필요합니다.",
+  "content": "■ 시장 요약\n12월 07일 마감 미국 증시는 S&P500(7,222.54, ▼1.02%)과 나스닥100(26,454.18, ▼1.64%)이 하락 마감했습니다. 12월 07일 마감 국내 증시는 코스피(5,328.41, ▲2.00%)와 코스닥(729.53, ▲3.15%)이 상승 마감했습니다.\n\n■ 핵심 이슈 3가지\n1. 미국 연방준비제도(Fed)의 2회 연속 금리 인상 가능성 및 추가 인상 우려 부각\n2. 미국 증시 23시간 거래 도입에 따른 야간 거래 유동성과 리스크 경고 확산\n3. 국내 실거주 중심 세제 개편으로 향후 5년간 세수 11조 7,427억 원 증가 전망\n\n■ 미국 증시 영향\n12월 07일 마감 미국 증시에서는 VIX 공포 지수가 23.26(▲7.34%)으로 치솟으며 기술주 중심의 낙폭(나스닥100 ▼1.64%)이 컸습니다. 연준의 통화정책 부담이 지수 하방 압력으로 작용하고 있습니다.\n\n■ 한국 증시 영향\n12월 07일 마감 국내 증시는 코스피(▲2.00%)와 코스닥(▲3.15%) 모두 강세를 보였습니다. 12월 08일 마감 원/달러 환율은 1,320.38원(▲0.34%)으로 소폭 상승했습니다.\n\n■ 관심 업종\nHD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션 (인기검색 TOP5 종목군)\n\n■ 투자 포인트\n미국 장기 금리 변동성 확대와 연준의 추가 금리 인상 경로에 주목해야 합니다. 12월 07일 마감 미국 증시의 기술주 조정 흐름 속에서 12월 07일 마감 국내 증시의 개별 종목 수급 변화를 보수적으로 점검하며 대응해야 합니다.",
   "market": {
-    "나스닥100": "26,895.39 ▼2.59%",
-    "S&P500": "7,297.07 ▼1.47%",
-    "다우존스": "50,760.79 ▼0.77%",
-    "코스피": "5,261.69 ▲0.38%",
-    "코스닥": "711.39 ━0.00%",
-    "원/달러": "1,316.18 ▼0.02%",
-    "달러인덱스": "105.04 ▲0.13%",
-    "미국채10년": "5.02 ▼1.06%",
-    "VIX(공포)": "21.67 ▲17.39%",
-    "금": "3,795.10 ▲0.31%",
-    "WTI유가": "84.17 ▲1.23%"
+    "나스닥100": "26,454.18 ▼1.64%",
+    "S&P500": "7,222.54 ▼1.02%",
+    "다우존스": "50,420.61 ▼0.67%",
+    "코스피": "5,328.41 ▲2.00%",
+    "코스닥": "729.53 ▲3.15%",
+    "원/달러": "1,320.38 ▲0.34%",
+    "달러인덱스": "104.64 ▲0.00%",
+    "미국채10년": "5.00 ▼0.36%",
+    "VIX(공포)": "23.26 ▲7.34%",
+    "금": "3,811.20 ▲0.70%",
+    "WTI유가": "81.06 ▼0.65%"
   },
   "links": [
     {
-      "title": "[100세시대 생애설계] 생애주기 단계 중•장년기 재무관리와 일의 재설계",
-      "url": "https://www.mk.co.kr/news/society/12227654"
+      "title": "[인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션",
+      "url": "https://www.mk.co.kr/news/stock/12228957"
     },
     {
-      "title": "[매경경영지원본부 칼럼] 미래 경쟁력을 위한 핵심인재 선발, 누구를 어떻게 육성할 것인가?",
-      "url": "https://www.mk.co.kr/news/business/12227650"
+      "title": "실거주 중심 세제개편에…“5년간 세수 11조7427억원 늘어”",
+      "url": "https://www.mk.co.kr/news/economy/12228951"
     },
     {
       "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥 - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3VuWl92aU02M1VCSjdtUlJMNGtkRi14Sm9SMjM0NjEzdnltRmpZT2lsa3hXeG9Mb2lhbzM2VGFiZk5reHNVeW9KU3B5SEs5R0R4bC1QSHhkY19FVGNWOUJ0WEZoWFhmaVY0b2I3b0xyeTlyenpiU1dKV205bWtINXRpZGNzSlZrSURJNUg2ZDhJdDB4U2I5bVJscXBiUQ?oc=5"
     },
     {
-      "title": "미국 증시 악재에도 코스피·코스닥 상승 출발 - YTN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YdG54eEx4cm50dGlMYmxSM09vX0s2VlNQYk95cmhDVER5YWZDOHZOVFBjTG9YTXI5YWhRTHpzbkJITDgwc2N4UnVmWVFYdHEzbDUwOHlaMGI0SU9SdWc?oc=5"
+      "title": "\"23시간 열린다고 덥석 샀다간 큰코다친다\"…나스닥 야간 거래의 치명적 함정 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UC1NcmljWGhJWEFteUJ0d0VOQ3o0VXVrUlJrMHRQeHdlR2pFV0NpSS1aMXBCS2gweEpodHVJNWZYZlQySU10eTg5Tnota0hmTXhZQlk2T21xdw?oc=5"
     },
     {
-      "title": "트럼프 “금리 너무 높은 건 연준 잘못…대폭 인하 필요” - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LQzZkQTE4aERXNm1qZEVkUzJBeDBhRi1EVFNqUk9BelJ2NGMxNzZ4NmF2MThCR0h4THUtakRKalFRTHk3WG5EbllLdDl1ampDWmc?oc=5"
+      "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" | - 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZUFTMUVKNTRsVjVSd24ycjdPLUhrNW1iSmhrSEZUdTgwZ1c4LTJMcW1NQnhCc3hmLTBsTHlpQV9UYXlseWpCNGotSm8wNmhmRjNjQk51aUU5SG5lbjFYaFp4aG9lWlF1UnVJZ0ZoTEs3Wmhh?oc=5"
     },
     {
-      "title": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SS3pqZnh3X3d6LWMxUjhKSW9oMWxJSF94SmtILXpSZ2ZQcGl6Z092aWpEVDBGR1E0YXRaSEM1VHFzeklNd3ZDYnN1UXk5eDNwT1ByMjZqN19yZw?oc=5"
+      "title": "경제전문가들, 美 연준 금리 2회 연속 인상 유력 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zMnR3bWZtTWJ3V0Q4djZCSU9xYm9yR2s2dFE3X0lpeGlrTlZnQ1Ntc1dnd3lRVUJYVXVIUkYtaEVWNlFaSWFKSHNDQXVZS3BkaXQ3eWszNU1YZw?oc=5"
     }
   ],
   "schedule": [
