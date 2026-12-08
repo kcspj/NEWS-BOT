@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-08",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "■ 시장 요약\n12월 07일 마감 미국 증시는 S&P500(7,222.54, ▼1.02%)과 나스닥100(26,454.18, ▼1.64%)이 하락 마감했습니다. 12월 07일 마감 국내 증시는 코스피(5,328.41, ▲2.00%)와 코스닥(729.53, ▲3.15%)이 상승 마감했습니다.\n\n■ 핵심 이슈 3가지\n1. 미국 연방준비제도(Fed)의 2회 연속 금리 인상 가능성 및 추가 인상 우려 부각\n2. 미국 증시 23시간 거래 도입에 따른 야간 거래 유동성과 리스크 경고 확산\n3. 국내 실거주 중심 세제 개편으로 향후 5년간 세수 11조 7,427억 원 증가 전망\n\n■ 미국 증시 영향\n12월 07일 마감 미국 증시에서는 VIX 공포 지수가 23.26(▲7.34%)으로 치솟으며 기술주 중심의 낙폭(나스닥100 ▼1.64%)이 컸습니다. 연준의 통화정책 부담이 지수 하방 압력으로 작용하고 있습니다.\n\n■ 한국 증시 영향\n12월 07일 마감 국내 증시는 코스피(▲2.00%)와 코스닥(▲3.15%) 모두 강세를 보였습니다. 12월 08일 마감 원/달러 환율은 1,320.38원(▲0.34%)으로 소폭 상승했습니다.\n\n■ 관심 업종\nHD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션 (인기검색 TOP5 종목군)\n\n■ 투자 포인트\n미국 장기 금리 변동성 확대와 연준의 추가 금리 인상 경로에 주목해야 합니다. 12월 07일 마감 미국 증시의 기술주 조정 흐름 속에서 12월 07일 마감 국내 증시의 개별 종목 수급 변화를 보수적으로 점검하며 대응해야 합니다.",
+  "market_raw": {
+    "나스닥100": {
+      "close": 26454.18,
+      "pct": -1.64,
+      "date": "12월 07일"
+    },
+    "S&P500": {
+      "close": 7222.54,
+      "pct": -1.02,
+      "date": "12월 07일"
+    },
+    "다우존스": {
+      "close": 50420.61,
+      "pct": -0.67,
+      "date": "12월 07일"
+    },
+    "코스피": {
+      "close": 5328.41,
+      "pct": 2.0,
+      "date": "12월 07일"
+    },
+    "코스닥": {
+      "close": 729.53,
+      "pct": 3.15,
+      "date": "12월 07일"
+    },
+    "원/달러": {
+      "close": 1320.38,
+      "pct": 0.34,
+      "date": "12월 08일"
+    },
+    "달러인덱스": {
+      "close": 104.64,
+      "pct": 0.0,
+      "date": "12월 08일"
+    },
+    "미국채10년": {
+      "close": 5.0,
+      "pct": -0.36,
+      "date": "12월 07일"
+    },
+    "VIX(공포)": {
+      "close": 23.26,
+      "pct": 7.34,
+      "date": "12월 07일"
+    },
+    "금": {
+      "close": 3811.2,
+      "pct": 0.7,
+      "date": "12월 08일"
+    },
+    "WTI유가": {
+      "close": 81.06,
+      "pct": -0.65,
+      "date": "12월 08일"
+    }
+  },
+  "links": [
+    {
+      "title": "[인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션",
+      "url": "https://www.mk.co.kr/news/stock/12228957"
+    },
+    {
+      "title": "실거주 중심 세제개편에…“5년간 세수 11조7427억원 늘어”",
+      "url": "https://www.mk.co.kr/news/economy/12228951"
+    },
+    {
+      "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3VuWl92aU02M1VCSjdtUlJMNGtkRi14Sm9SMjM0NjEzdnltRmpZT2lsa3hXeG9Mb2lhbzM2VGFiZk5reHNVeW9KU3B5SEs5R0R4bC1QSHhkY19FVGNWOUJ0WEZoWFhmaVY0b2I3b0xyeTlyenpiU1dKV205bWtINXRpZGNzSlZrSURJNUg2ZDhJdDB4U2I5bVJscXBiUQ?oc=5"
+    },
+    {
+      "title": "\"23시간 열린다고 덥석 샀다간 큰코다친다\"…나스닥 야간 거래의 치명적 함정 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UC1NcmljWGhJWEFteUJ0d0VOQ3o0VXVrUlJrMHRQeHdlR2pFV0NpSS1aMXBCS2gweEpodHVJNWZYZlQySU10eTg5Tnota0hmTXhZQlk2T21xdw?oc=5"
+    },
+    {
+      "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" | - 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZUFTMUVKNTRsVjVSd24ycjdPLUhrNW1iSmhrSEZUdTgwZ1c4LTJMcW1NQnhCc3hmLTBsTHlpQV9UYXlseWpCNGotSm8wNmhmRjNjQk51aUU5SG5lbjFYaFp4aG9lWlF1UnVJZ0ZoTEs3Wmhh?oc=5"
+    },
+    {
+      "title": "경제전문가들, 美 연준 금리 2회 연속 인상 유력 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zMnR3bWZtTWJ3V0Q4djZCSU9xYm9yR2s2dFE3X0lpeGlrTlZnQ1Ntc1dnd3lRVUJYVXVIUkYtaEVWNlFaSWFKSHNDQXVZS3BkaXQ3eWszNU1YZw?oc=5"
+    }
+  ]
+}
