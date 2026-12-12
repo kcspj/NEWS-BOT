@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-11",
-  "title": "☀️ AI 경제 브리핑",
-  "content": "안녕하십니까. 리서치센터 수석 애널리스트입니다. 2026년 12월 11일(금요일) 모닝 브리핑을 전해드립니다.\n\n■ 시장 요약\n12월 10일 마감 미국 증시는 연준의 금리 인상 여파로 다우존스가 49,148.59(▼3.13%), S&P500이 7,046.57(▼2.91%), 나스닥100이 25,980.12(▼3.25%)로 급락했습니다. 같은 날 12월 10일 마감 국내 증시 역시 코스피 5,064.32(▼5.36%), 코스닥 707.88(▼3.53%)로 크게 하락했습니다. 12월 11일 마감 원/달러 환율은 1,324.16원(▲0.54%)을 기록했습니다.\n\n■ 핵심 이슈 3가지\n1. 美 연준, 기준금리 0.25%p 인상 단행\n2. 트럼프 대통령, 연준의 금리 인상 결정 맹비난 및 워시 의장 직격\n3. 미국 증시 하루 23시간 거래 전면 개시\n\n■ 미국 증시 영향\n12월 10일 마감 미국 증시는 연준의 금리 인상과 통화 긴축 우려 확대로 3대 지수가 일제히 3% 안팎의 급락세를 기록했습니다.\n\n■ 한국 증시 영향\n12월 10일 마감 국내 증시는 미국 증시의 폭락 및 글로벌 위험 회피 심리 확산으로 코스피가 5% 넘게 급락하며 투자 심리가 크게 위축되었습니다.\n\n■ 관심 업종\n방어주 및 고배당, 환율 상승 수혜 수출주\n\n■ 투자 포인트\n12월 11일 마감 VIX 지수가 25.79를 기록하는 등 변동성이 확대된 만큼, 추격 매수를 자제하고 리스크 관리에 집중해야 합니다.",
+  "date": "2026-12-12",
+  "title": "☀️ 주말 AI 경제 브리핑",
+  "content": "안녕하십니까. 리서치센터 수석 애널리스트입니다. 2026년 12월 12일 주간 마감 시장 브리핑을 전해드립니다.\n\n■ 시장 요약\n12월 11일 마감 미국 증시는 나스닥100이 26,312.85(▲1.28%)로 상승했으나 다우존스는 48,993.88(▼0.31%)로 혼조세를 보였고, VIX는 23.25(▼11.36%)로 하락했습니다. 12월 11일 마감 국내 증시는 코스피가 5,064.32(▼5.36%), 코스닥이 707.88(▼3.53%)로 급락 마감했습니다. 12월 12일 마감 원/달러 환율은 1,323.70원(▼0.17%)을 기록했습니다.\n\n■ 핵심 이슈 3가지\n1. 미국 연방준비제도(Fed)의 기준금리 0.25%p 인상 및 트럼프 대통령의 연준 맹폭 비판\n2. 미국 증시 일 23시간 거래 체제 도입 (국내 한낮 거래 가능)\n3. 2027년 AI 투자 회복에 따른 유럽 대비 미국 증시 우위 전망\n\n■ 미국 증시 영향\n12월 11일 마감 미국 증시에서는 연준의 금리 인상 악재에도 불구하고 나스닥100(▲1.28%) 중심의 기술주가 선방했습니다. VIX 지수가 23.25(▼11.36%)로 급락하며 공포 심리가 완화되었고, 23시간 거래 허용 이슈로 유동성 유입 환경이 조성되고 있습니다.\n\n■ 한국 증시 영향\n12월 11일 마감 국내 증시는 글로벌 매크로 불확실성과 연동되며 코스피(▼5.36%)와 코스닥(▼3.53%) 모두 큰 폭의 조정을 받았습니다. 다만 12월 12일 마감 원/달러 환율이 1,323.70원(▼0.17%)으로 하락 안정세를 보인 점은 추가 환율 충격을 제한하는 요인입니다.\n\n■ 관심 업종\n- AI 인프라 및 반도체 관련 기술주\n- 글로벌 거래 시간 확대 수혜 증권주\n\n■ 투자 포인트\n12월 11일 마감 미국 나스닥의 반등과 달리 12월 11일 마감 국내 증시는 변동성이 확대되었습니다. 과도한 지수 낙폭 이후 환율(1,323.70원) 안정세와 연준 금리 인상 후속 영향을 점검하며, AI 투자 회복 수혜주 중심의 선별적 대응이 필요합니다.",
   "market": {
-    "나스닥100": "25,980.12 ▼3.25%",
-    "S&P500": "7,046.57 ▼2.91%",
-    "다우존스": "49,148.59 ▼3.13%",
+    "나스닥100": "26,312.85 ▲1.28%",
+    "S&P500": "7,066.17 ▲0.28%",
+    "다우존스": "48,993.88 ▼0.31%",
     "코스피": "5,064.32 ▼5.36%",
     "코스닥": "707.88 ▼3.53%",
-    "원/달러": "1,324.16 ▲0.54%",
-    "달러인덱스": "105.08 ▼0.56%",
-    "미국채10년": "4.93 ▼0.16%",
-    "VIX(공포)": "25.79 ▼1.68%",
-    "금": "3,755.70 ▲0.26%",
-    "WTI유가": "77.04 ▼5.95%"
+    "원/달러": "1,323.70 ▼0.17%",
+    "달러인덱스": "105.51 ▼0.15%",
+    "미국채10년": "4.88 ▼0.93%",
+    "VIX(공포)": "23.25 ▼11.36%",
+    "금": "3,743.70 ▼0.06%",
+    "WTI유가": "77.20 ▼5.75%"
   },
   "links": [
     {
-      "title": "또래 여학생 9명 신체 합성…여수서 ‘인공지능 불법 합성 ’ 10대 입건",
-      "url": "https://www.mk.co.kr/news/society/12232329"
+      "title": "“술 취해 기억 나질 않아”…직장동료 차도로 밀어 살해한 50대",
+      "url": "https://www.mk.co.kr/news/society/12232727"
     },
     {
-      "title": "대법관까지 증인 신청하겠다는 與…헌재 수용 여부에 촉각",
-      "url": "https://www.mk.co.kr/news/society/12232322"
+      "title": "가평서 3천만원 상당 귀금속 훔친 50대…잡고 보니 강남·서대문 절도 용의자",
+      "url": "https://www.mk.co.kr/news/society/12232726"
+    },
+    {
+      "title": "AI 투자 회복 땐 2027년 유럽 증시, 미국 증시에 뒤처질 가능성 - Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94LV9EbU5tUjNkNnhkSEFaQm1wa0tBU01nWnE2SFhsRmlUY0lGbDVPdlRrZXJzcFRWQ01HTnZ2aER4ZmRURmd0ODM5RkQ3QVdpUUo5NjFCOTBEbkw0cnh1VXMwSkptQ1ZnN0NWTm1NaFc?oc=5"
     },
     {
       "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 - BBC",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5"
     },
     {
-      "title": "미국 증시 폭락 여파…日 닛케이 3.76% 급락 - 뉴스웍스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBITlBxUm1IeEFlOFU1aExFTUM0MzUxSEdYQkl0QjR5MmJHLWRrTWN2NDNvR0ZJeVhlQ1g4bWJ4eEV5ZUUyM1NYVENHYWc1Wlh4dWhJcU9TQXRlaldqelA5WWotRU9sQUdWR2l5YjI1SdIBc0FVX3lxTFB0dHdYVmUyWFFtYVpyWlF6bzZHRk9xeFFGdGctTEYtaXFyajg0dmdOem1iY0hTOTFsVnZ2eXBsdzhHVG1RQ0VyR0ZjdUxiMmNaTEUtZEJXZV8xOWdqWHF3VVJHcWVGRmxIVVU0NmdtUEl3NHc?oc=5"
-    },
-    {
       "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
     },
     {
-      "title": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격 - 이로운넷",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44SjA4UFRqOWdGTEJKS3E2ellzTmVFWDZUOS1kRkJ2NGs1VXE4eEJfeG9iNWd5WEhFZTlaLVRKT1oyVmVwTzl2R1JHQ2k5d3hLMXh3RzRFQlpiLWI1SEdfYzJnekxxUQ?oc=5"
+      "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭 - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44RnR2ZTBaOTAtSGRVdnpQVkJGYS1iRzB3MzN5RHZaYVVuMUc2NEljYVJlRWFsOW1JWVhWd0VGQlBhODh1dWdhYnZ4ZklHd0tsLWxXcWp4R3l1QQ?oc=5"
     }
   ],
   "schedule": [
