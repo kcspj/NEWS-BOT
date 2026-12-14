@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-14",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "■ 시장 요약\n12월 11일 마감 미국 증시는 나스닥100이 26,312.85(▲1.28%), S&P500이 7,066.17(▲0.28%) 상승했",
+  "market_raw": {
+    "나스닥100": {
+      "close": 26312.85,
+      "pct": 1.28,
+      "date": "12월 11일"
+    },
+    "S&P500": {
+      "close": 7066.17,
+      "pct": 0.28,
+      "date": "12월 11일"
+    },
+    "다우존스": {
+      "close": 48993.88,
+      "pct": -0.31,
+      "date": "12월 11일"
+    },
+    "코스피": {
+      "close": 5131.24,
+      "pct": 1.32,
+      "date": "12월 11일"
+    },
+    "코스닥": {
+      "close": 734.17,
+      "pct": 3.71,
+      "date": "12월 11일"
+    },
+    "원/달러": {
+      "close": 1327.18,
+      "pct": 0.1,
+      "date": "12월 14일"
+    },
+    "달러인덱스": {
+      "close": 105.71,
+      "pct": 0.19,
+      "date": "12월 14일"
+    },
+    "미국채10년": {
+      "close": 4.88,
+      "pct": -0.93,
+      "date": "12월 11일"
+    },
+    "VIX(공포)": {
+      "close": 22.8,
+      "pct": -1.94,
+      "date": "12월 14일"
+    },
+    "금": {
+      "close": 3717.5,
+      "pct": -0.7,
+      "date": "12월 14일"
+    },
+    "WTI유가": {
+      "close": 77.83,
+      "pct": 0.82,
+      "date": "12월 14일"
+    }
+  },
+  "links": [
+    {
+      "title": "점심엔 성악가, 주말엔 발레리나…무대 위로 올라간 직장인들",
+      "url": "https://www.mk.co.kr/news/culture/12233963"
+    },
+    {
+      "title": "“국내 생산 금 350㎏ 첫 매입”…한은, 13년만에 실물 금 매입",
+      "url": "https://www.mk.co.kr/news/economy/12233962"
+    },
+    {
+      "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aSjgzSHpyVlJBRHVEYnBJM3dObDJQMkxxY0QxeVEwZ0JzbnF4ZnlfZVBYWnlKS0l2eUl2RmdFYWVrV1YxZEdHbEVYZFZybm9YZFE?oc=5"
+    },
+    {
+      "title": "악재 해소에도 반등 못한 미국 증시…연말 산타랠리 기대감 약화 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DSFZFTm83XzNUWGJVNU8wcWVxekt3NXhFanFtSzZFeGs5clRuX3FvQ0t4aXpKTFhuZGtpVEdnU2FZdTJMWFhWWC0yb2R3WDIxdlg0aWpBa045Z0piSVJueUVGelpFTnJOd0R5VzBsVQ?oc=5"
+    },
+    {
+      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
+    },
+    {
+      "title": "[12월 3주차] 금주 국내외 경제 전망 - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XMC0yTHgtMDB0ZmZoZXdaODUxem9wNktkRHZ6bDRuOVk5UzRVdXU5RjRkWXllZWNEbGZpelpvaXlkNGhTQ1I3VEFxTEpmd05tbEFKLUZrQnBSOUNSRm1SaWVGTHNZenVfM3ZLMQ?oc=5"
+    }
+  ]
+}
