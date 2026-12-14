@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-13",
-  "title": "☀️ 주말 AI 경제 브리핑",
-  "content": "■ 시장 요약\n12월 11일 마감 미국 증시는 S&P500이 7,066.17(▲0.28%), 나스닥100이 26,312.85(▲1.28%)로 상승한 반면, 다우존스는 48,993.88(▼0.31%)로 마감했습니다. 12월 11일 마감 국내 증시는 코스피 5,064.32(▼5.36%), 코스닥 707.88(▼3.53%)을 기록했습니다. 12월 13일 마감 원/달러 환율은 1,323.70원(▼0.17%)입니다.\n\n■ 핵심 이슈 3가지\n1. 미국 연방준비제도, 기준금리 0.25%p 인상 및 트럼프 대통령의 강한 반발\n2. 미국 증시 하루 23시간 거래 체제 본격화\n3. 미국 개인 투자자들의 대규모 매도세 전환(S&P500 강세 속 인기주 하락)\n\n■ 미국 증시 영향\n12월 11일 마감 기준 VIX 지수가 23.25(▼11.36%)로 하락하며 공포 심리는 완화되었습니다. 다만 금리 인상 여파와 연준을 향한 정치적 압박이 다우존스(▼0.31%) 등 전통주 중심의 상단에 부담을 주고 있습니다.\n\n■ 한국 증시 영향\n12월 11일 마감 기준 코스피(▼5.36%)와 코스닥(▼3.53%)이 큰 폭으로 조정을 받았습니다. 글로벌 통화정책 불확실성과 수급 변동성이 국내 증시 전반의 체력을 일시적으로 약화시켰습니다.\n\n■ 관심 업종\n글로벌 23시간 거래 인프라 관련 핀테크·증권주, 변동성 장세 속 실적 가시성이 높은 대형 IT주.\n\n■ 투자 포인트\n지수 변동성이 확대된 국면인 만큼, 12월 11일 마감 미국 10년물 국채금리(4.88%, ▼0.93%)와 WTI 유가(77.20달러, ▼5.75%) 등 거시 지표의 안정화 여부를 확인하며 보수적이고 분할적인 접근이 필요합니다.",
+  "date": "2026-12-14",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "■ 시장 요약\n12월 11일 마감 미국 증시는 나스닥100이 26,312.85(▲1.28%), S&P500이 7,066.17(▲0.28%) 상승했",
   "market": {
     "나스닥100": "26,312.85 ▲1.28%",
     "S&P500": "7,066.17 ▲0.28%",
     "다우존스": "48,993.88 ▼0.31%",
-    "코스피": "5,064.32 ▼5.36%",
-    "코스닥": "707.88 ▼3.53%",
-    "원/달러": "1,323.70 ▼0.17%",
-    "달러인덱스": "105.51 ▼0.15%",
+    "코스피": "5,131.24 ▲1.32%",
+    "코스닥": "734.17 ▲3.71%",
+    "원/달러": "1,327.18 ▲0.10%",
+    "달러인덱스": "105.71 ▲0.19%",
     "미국채10년": "4.88 ▼0.93%",
-    "VIX(공포)": "23.25 ▼11.36%",
-    "금": "3,743.70 ▼0.06%",
-    "WTI유가": "77.20 ▼5.75%"
+    "VIX(공포)": "22.80 ▼1.94%",
+    "금": "3,717.50 ▼0.70%",
+    "WTI유가": "77.83 ▲0.82%"
   },
   "links": [
     {
-      "title": "대학가로 번진 ‘曺탄핵 규탄’…176건 시국선언 지도까지 나왔다",
-      "url": "https://www.mk.co.kr/news/society/12233203"
+      "title": "점심엔 성악가, 주말엔 발레리나…무대 위로 올라간 직장인들",
+      "url": "https://www.mk.co.kr/news/culture/12233963"
     },
     {
-      "title": "AI에 별얘기 다 털어놨는데…내 말못할 고민, 몇백억에 팔린다",
-      "url": "https://www.mk.co.kr/news/it/12233198"
+      "title": "“국내 생산 금 350㎏ 첫 매입”…한은, 13년만에 실물 금 매입",
+      "url": "https://www.mk.co.kr/news/economy/12233962"
     },
     {
-      "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5"
+      "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aSjgzSHpyVlJBRHVEYnBJM3dObDJQMkxxY0QxeVEwZ0JzbnF4ZnlfZVBYWnlKS0l2eUl2RmdFYWVrV1YxZEdHbEVYZFZybm9YZFE?oc=5"
     },
     {
-      "title": "S&P500 +5.5%, 개미 인기주 -12%…2017년 이후 최대 매도로 돌아선 미국 개미｜Global Money Club - 중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtdXNHMXdHWkJVWmdubHE0aWlIMXBGQkp0TVZIZ1gzUUlpTWRxczQzNGx4ZWNCWU02NVJCbFRhcU15Y2dfRW41UkxlOTk3aXM1cFVCZ0tKbkI3cTg?oc=5"
+      "title": "악재 해소에도 반등 못한 미국 증시…연말 산타랠리 기대감 약화 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DSFZFTm83XzNUWGJVNU8wcWVxekt3NXhFanFtSzZFeGs5clRuX3FvQ0t4aXpKTFhuZGtpVEdnU2FZdTJMWFhWWC0yb2R3WDIxdlg0aWpBa045Z0piSVJueUVGelpFTnJOd0R5VzBsVQ?oc=5"
     },
     {
       "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
     },
     {
-      "title": "트럼프, 연준 금리 인상에 격노…\"미국 경제 죽이려 한다\" - KBC광주방송",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aYlJjdE1UM2V3TGNEZk5zcXZvemdUMURLdnppNVp1Tl80d0NEM0FuNE4yZFVLSm9LbzdHX3lZU21wNnptMUJQLVhxdW1jTHo3M1haV2FjOXhnZEs3WFBzdw?oc=5"
+      "title": "[12월 3주차] 금주 국내외 경제 전망 - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XMC0yTHgtMDB0ZmZoZXdaODUxem9wNktkRHZ6bDRuOVk5UzRVdXU5RjRkWXllZWNEbGZpelpvaXlkNGhTQ1I3VEFxTEpmd05tbEFKLUZrQnBSOUNSRm1SaWVGTHNZenVfM3ZLMQ?oc=5"
     }
   ],
   "schedule": [
