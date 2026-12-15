@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "title": "☀️ AI 경제 브리핑",
-  "content": "■ 시장 요약\n12월 11일 마감 미국 증시는 나스닥100이 26,312.85(▲1.28%), S&P500이 7,066.17(▲0.28%) 상승했",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
   "market": {
-    "나스닥100": "26,312.85 ▲1.28%",
-    "S&P500": "7,066.17 ▲0.28%",
-    "다우존스": "48,993.88 ▼0.31%",
-    "코스피": "5,131.24 ▲1.32%",
-    "코스닥": "734.17 ▲3.71%",
-    "원/달러": "1,327.18 ▲0.10%",
-    "달러인덱스": "105.71 ▲0.19%",
-    "미국채10년": "4.88 ▼0.93%",
-    "VIX(공포)": "22.80 ▼1.94%",
-    "금": "3,717.50 ▼0.70%",
-    "WTI유가": "77.83 ▲0.82%"
+    "나스닥100": "25,951.63 ▼1.37%",
+    "S&P500": "6,984.58 ▼1.15%",
+    "다우존스": "48,499.55 ▼1.01%",
+    "코스피": "5,011.07 ▼2.34%",
+    "코스닥": "729.26 ▼0.67%",
+    "원/달러": "1,328.98 ▲0.43%",
+    "달러인덱스": "105.93 ▲0.40%",
+    "미국채10년": "4.86 ▼0.49%",
+    "VIX(공포)": "24.61 ▲5.85%",
+    "금": "3,700.50 ▼1.15%",
+    "WTI유가": "77.25 ▲0.06%"
   },
   "links": [
     {
-      "title": "점심엔 성악가, 주말엔 발레리나…무대 위로 올라간 직장인들",
-      "url": "https://www.mk.co.kr/news/culture/12233963"
+      "title": "앤트로픽, 한국·일본서 ‘클로드’ 재판매 첫 시동... 삼성SDS·LG CNS·SK AX·메가존클라우드 합류",
+      "url": "https://www.mk.co.kr/news/it/12234381"
     },
     {
-      "title": "“국내 생산 금 350㎏ 첫 매입”…한은, 13년만에 실물 금 매입",
-      "url": "https://www.mk.co.kr/news/economy/12233962"
+      "title": "李대통령 “모두의 AI 오늘 첫걸음…인공지능 강국 대한민국 이정표 될 것”",
+      "url": "https://www.mk.co.kr/news/politics/12234380"
     },
     {
-      "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익 - 매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aSjgzSHpyVlJBRHVEYnBJM3dObDJQMkxxY0QxeVEwZ0JzbnF4ZnlfZVBYWnlKS0l2eUl2RmdFYWVrV1YxZEdHbEVYZFZybm9YZFE?oc=5"
+      "title": "'주식 괜히 팔았나'…개미들 귀 번쩍 뜨일 '파격 전망' 떴다 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90M2JTSHYxa0R1UjBTN3k5bGRNWldUNEFLM2xpRmhoenBLSlFUVEpCa0h3TXk1V2x3M0huZzNuUmp6WU10cHpOUVN0czJpV1RXbWEzUkZPZ1AxUQ?oc=5"
     },
     {
-      "title": "악재 해소에도 반등 못한 미국 증시…연말 산타랠리 기대감 약화 - 전남일보|진일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DSFZFTm83XzNUWGJVNU8wcWVxekt3NXhFanFtSzZFeGs5clRuX3FvQ0t4aXpKTFhuZGtpVEdnU2FZdTJMWFhWWC0yb2R3WDIxdlg0aWpBa045Z0piSVJueUVGelpFTnJOd0R5VzBsVQ?oc=5"
+      "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜? - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5"
     },
     {
       "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
     },
     {
-      "title": "[12월 3주차] 금주 국내외 경제 전망 - KB Think",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XMC0yTHgtMDB0ZmZoZXdaODUxem9wNktkRHZ6bDRuOVk5UzRVdXU5RjRkWXllZWNEbGZpelpvaXlkNGhTQ1I3VEFxTEpmd05tbEFKLUZrQnBSOUNSRm1SaWVGTHNZenVfM3ZLMQ?oc=5"
+      "title": "연준 무살렘: 미국 경제, 금리 인상 감당할 만큼 견조 - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmxkdkxpb2k1NzA2elAxNVUzLTA5M0tJWDkxblp5MHQ1dUJLNmo5WHlwdURmOEU5bW1hLW5HV1hsTUN2UmM3a3pYRDNyclUybjJoWUxsdXo5X1lFQXlpT21tS2dCbWwwWFFXVzA5SzNLYkFLREkxM3A4WUFibXZzakFSazJGemczU2wzQlFwNnFZY0R0c19DdUVGdll4VldSMi1VYTgxRllCVjU5ckI5V293WTF0a3N3Z185cW5CZw?oc=5"
     }
   ],
   "schedule": [
     {
       "time": "종일",
-      "name": "4분기 이후 새로운 랠리가능성"
+      "name": "야간선물지수,나스닥선물지수 매일점검,거래량"
     },
     {
       "time": "종일",
-      "name": "야간선물지수,나스닥선물지수 매일점검,거래량"
+      "name": "4분기 이후 새로운 랠리가능성"
     }
   ]
 }
