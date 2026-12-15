@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-16",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 26002.97,
+      "pct": 0.2,
+      "date": "12월 15일"
+    },
+    "S&P500": {
+      "close": 6960.79,
+      "pct": -0.34,
+      "date": "12월 15일"
+    },
+    "다우존스": {
+      "close": 48089.42,
+      "pct": -0.85,
+      "date": "12월 15일"
+    },
+    "코스피": {
+      "close": 5010.04,
+      "pct": -2.36,
+      "date": "12월 15일"
+    },
+    "코스닥": {
+      "close": 740.52,
+      "pct": 0.86,
+      "date": "12월 15일"
+    },
+    "원/달러": {
+      "close": 1340.18,
+      "pct": 1.27,
+      "date": "12월 15일"
+    },
+    "달러인덱스": {
+      "close": 105.92,
+      "pct": 0.0,
+      "date": "12월 15일"
+    },
+    "미국채10년": {
+      "close": 4.86,
+      "pct": 0.0,
+      "date": "12월 15일"
+    },
+    "VIX(공포)": {
+      "close": 25.18,
+      "pct": 2.32,
+      "date": "12월 15일"
+    },
+    "금": {
+      "close": 3711.7,
+      "pct": 0.6,
+      "date": "12월 15일"
+    },
+    "WTI유가": {
+      "close": 76.16,
+      "pct": -1.75,
+      "date": "12월 15일"
+    }
+  },
+  "links": [
+    {
+      "title": "25년 만에 바뀌는 유로화 지폐…새 주인공은 유럽의 새와 강",
+      "url": "https://www.mk.co.kr/news/world/12235083"
+    },
+    {
+      "title": "유로화 새 지폐에 토종새·강 넣는다 … 24년 만에 개편",
+      "url": "https://www.mk.co.kr/news/world/12235081"
+    },
+    {
+      "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5"
+    },
+    {
+      "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜? - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5"
+    },
+    {
+      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
+    },
+    {
+      "title": "[글로벌 경제 이슈] 연준, 기준금리 0.25P↑…내년에도 두 차례 인상 시사 - 중소기업뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZbFRiRHBPclVkeDd3Q0p4ZFBiZVczM2VBOS1JVWNrMXZzbUtUYzN0OWYwREJ1d3JRNjdwX0V3SEtiQ0ZfODgza0VSZnZpb0owR1g3ajJWREdXMWhtOUZWRlpQdUF2czhqRTFPUWtB?oc=5"
+    }
+  ]
+}
