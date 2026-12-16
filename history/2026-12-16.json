@@ -4,85 +4,85 @@
   "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
   "market_raw": {
     "나스닥100": {
-      "close": 26002.97,
-      "pct": 0.2,
-      "date": "12월 15일"
+      "close": 25951.63,
+      "pct": -1.37,
+      "date": "12월 14일"
     },
     "S&P500": {
-      "close": 6960.79,
-      "pct": -0.34,
-      "date": "12월 15일"
+      "close": 6984.58,
+      "pct": -1.15,
+      "date": "12월 14일"
     },
     "다우존스": {
-      "close": 48089.42,
-      "pct": -0.85,
-      "date": "12월 15일"
+      "close": 48499.55,
+      "pct": -1.01,
+      "date": "12월 14일"
     },
     "코스피": {
-      "close": 5010.04,
-      "pct": -2.36,
+      "close": 5039.69,
+      "pct": 0.59,
       "date": "12월 15일"
     },
     "코스닥": {
-      "close": 740.52,
-      "pct": 0.86,
+      "close": 732.52,
+      "pct": -1.08,
       "date": "12월 15일"
     },
     "원/달러": {
-      "close": 1340.18,
-      "pct": 1.27,
-      "date": "12월 15일"
+      "close": 1356.46,
+      "pct": 2.51,
+      "date": "12월 16일"
     },
     "달러인덱스": {
-      "close": 105.92,
-      "pct": 0.0,
-      "date": "12월 15일"
+      "close": 106.22,
+      "pct": 0.29,
+      "date": "12월 16일"
     },
     "미국채10년": {
       "close": 4.86,
-      "pct": 0.0,
-      "date": "12월 15일"
+      "pct": -0.49,
+      "date": "12월 14일"
     },
     "VIX(공포)": {
-      "close": 25.18,
-      "pct": 2.32,
-      "date": "12월 15일"
+      "close": 24.22,
+      "pct": -1.58,
+      "date": "12월 16일"
     },
     "금": {
-      "close": 3711.7,
-      "pct": 0.6,
-      "date": "12월 15일"
+      "close": 3676.3,
+      "pct": -1.65,
+      "date": "12월 16일"
     },
     "WTI유가": {
-      "close": 76.16,
-      "pct": -1.75,
-      "date": "12월 15일"
+      "close": 76.22,
+      "pct": 0.18,
+      "date": "12월 16일"
     }
   },
   "links": [
     {
-      "title": "25년 만에 바뀌는 유로화 지폐…새 주인공은 유럽의 새와 강",
-      "url": "https://www.mk.co.kr/news/world/12235083"
+      "title": "과기부, 2045년 ‘30대 미래기술’ 초안 공개…내년 4월 최종 확정",
+      "url": "https://www.mk.co.kr/news/it/12235979"
     },
     {
-      "title": "유로화 새 지폐에 토종새·강 넣는다 … 24년 만에 개편",
-      "url": "https://www.mk.co.kr/news/world/12235081"
+      "title": "‘검사 면직’ 처분받은 박상용 “조작기소 특검법 헌법소원 청구할 것”",
+      "url": "https://www.mk.co.kr/news/society/12235977"
+    },
+    {
+      "title": "글로벌 증시 강세에도 투자자들은 여전히 미국 주식 선호 - IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOd1E0ajdoMXNoMmlwYnpULW5mV1FMLUlEcXhDM2hmaU1KYm9Wd1dfbzQwOXVCVHZ1Q2ctVjQ2S0FWUlZ6QlJidHloZTdnX2xiSU1LYlI3ZHRQQVk0YXliLWpmdWJVaUVrWEs4eTViRHF6c1VWVWM0eFBabGlBX3FlVFdodk1LY1ZZd053d3RMZlFvUXFzTzl1QXFKSGFyTExqTS11TmJ6S0M2QVVLZzNnb0JHWEJXYmdDTTFFOXdJTW5FcmVEaFAxdU1hdnRVX01feFM5NFp5ZDRGWGM4NG00Rk9zRGhiQ0xUMGxHXzZiSmtGX3NEcHp1eTNLQkV3SFZCTDRyQXF1UWQ1bGx1dS1FNHY4X0QxNklhdW9LQkRPUjNjX1BxQTNmandOc2hDWmxxWmc0OVV5cE8tdTZwMHd0QjJNRzBTM2xya1BJckF4VHVFVjd2TDF1cFRRWG9RMGlSNFJtNVJSdE1oeTRBcXFXV1RSSFI?oc=5"
     },
     {
       "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5"
     },
     {
-      "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜? - 매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5"
-    },
-    {
       "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
     },
     {
-      "title": "[글로벌 경제 이슈] 연준, 기준금리 0.25P↑…내년에도 두 차례 인상 시사 - 중소기업뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZbFRiRHBPclVkeDd3Q0p4ZFBiZVczM2VBOS1JVWNrMXZzbUtUYzN0OWYwREJ1d3JRNjdwX0V3SEtiQ0ZfODgza0VSZnZpb0owR1g3ajJWREdXMWhtOUZWRlpQdUF2czhqRTFPUWtB?oc=5"
+      "title": "뉴욕｜골드만, 연준 마지막 금리 인상 1월로 앞당겨 - OBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SSklrY1lfdlhoZWJPY3JoR0NZN1QxOWU1MHRKWS1GQjhCeGc3M3NFQk5JTXd0VlRlYU0wZndEcldJUGFrLTBhQng3X2lheEZhN1JkUW96dTF4VTZ2NTZzdGtlbjI0V3JSVXc?oc=5"
     }
   ]
 }
