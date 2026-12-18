@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-18",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 27406.29,
+      "pct": 4.39,
+      "date": "12월 17일"
+    },
+    "S&P500": {
+      "close": 7196.6,
+      "pct": 3.19,
+      "date": "12월 17일"
+    },
+    "다우존스": {
+      "close": 48973.79,
+      "pct": 2.21,
+      "date": "12월 17일"
+    },
+    "코스피": {
+      "close": 5218.24,
+      "pct": 1.25,
+      "date": "12월 17일"
+    },
+    "코스닥": {
+      "close": 753.76,
+      "pct": 1.39,
+      "date": "12월 17일"
+    },
+    "원/달러": {
+      "close": 1338.97,
+      "pct": -1.05,
+      "date": "12월 18일"
+    },
+    "달러인덱스": {
+      "close": 106.01,
+      "pct": -0.58,
+      "date": "12월 18일"
+    },
+    "미국채10년": {
+      "close": 4.97,
+      "pct": 1.55,
+      "date": "12월 17일"
+    },
+    "VIX(공포)": {
+      "close": 20.38,
+      "pct": -14.26,
+      "date": "12월 17일"
+    },
+    "금": {
+      "close": 3715.5,
+      "pct": 2.11,
+      "date": "12월 18일"
+    },
+    "WTI유가": {
+      "close": 80.61,
+      "pct": 2.9,
+      "date": "12월 18일"
+    }
+  },
+  "links": [
+    {
+      "title": "SK하이닉스 담고 삼성전자 던졌다…초고수, 22% 뛴 다우데이타도 정리[주식 초고수는 지금]",
+      "url": "https://www.mk.co.kr/news/stock/12237546"
+    },
+    {
+      "title": "“직무 맞춤형 교육”…IPARK현산, 공정거래 CP 평가 4년 연속 AA등급",
+      "url": "https://www.mk.co.kr/news/realestate/12237544"
+    },
+    {
+      "title": "[미국증시] 사상 최대 옵션 만기…반도체 랠리 시험대 - 자본시장뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MU1dwYXNpV3RGY2dTWV9tWVNsUG5OSFVxb0FHWVNJOGRoQTNaTDJrZkoxa0FYZWZ5OE1TeUlIYTVSOF85RFZhMmlJUksxNXh4VDE2aFVEMEZkZV9sSThNNkVoMHB5MnZB?oc=5"
+    },
+    {
+      "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5"
+    },
+    {
+      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
+    },
+    {
+      "title": "[글로벌 경제 이슈] 연준, 기준금리 0.25P↑…내년에도 두 차례 인상 시사 - 중소기업뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZbFRiRHBPclVkeDd3Q0p4ZFBiZVczM2VBOS1JVWNrMXZzbUtUYzN0OWYwREJ1d3JRNjdwX0V3SEtiQ0ZfODgza0VSZnZpb0owR1g3ajJWREdXMWhtOUZWRlpQdUF2czhqRTFPUWtB?oc=5"
+    }
+  ]
+}
