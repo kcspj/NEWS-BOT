@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-19",
+  "title": "☀️ 주말 AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 27826.76,
+      "pct": 1.53,
+      "date": "12월 18일"
+    },
+    "S&P500": {
+      "close": 7301.33,
+      "pct": 1.46,
+      "date": "12월 18일"
+    },
+    "다우존스": {
+      "close": 49574.6,
+      "pct": 1.23,
+      "date": "12월 18일"
+    },
+    "코스피": {
+      "close": 5150.48,
+      "pct": -0.06,
+      "date": "12월 18일"
+    },
+    "코스닥": {
+      "close": 746.92,
+      "pct": 0.47,
+      "date": "12월 18일"
+    },
+    "원/달러": {
+      "close": 1347.0,
+      "pct": 0.61,
+      "date": "12월 19일"
+    },
+    "달러인덱스": {
+      "close": 106.44,
+      "pct": 0.37,
+      "date": "12월 18일"
+    },
+    "미국채10년": {
+      "close": 4.98,
+      "pct": 0.16,
+      "date": "12월 18일"
+    },
+    "VIX(공포)": {
+      "close": 17.39,
+      "pct": -14.67,
+      "date": "12월 18일"
+    },
+    "금": {
+      "close": 3675.1,
+      "pct": -1.59,
+      "date": "12월 18일"
+    },
+    "WTI유가": {
+      "close": 81.05,
+      "pct": -0.56,
+      "date": "12월 18일"
+    }
+  },
+  "links": [
+    {
+      "title": "고3도 거리로 나와...대구서 국회까지 360km ‘曺탄핵 규탄’ 대장정",
+      "url": "https://www.mk.co.kr/news/politics/12238349"
+    },
+    {
+      "title": "“강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출",
+      "url": "https://www.mk.co.kr/news/economy/12238348"
+    },
+    {
+      "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍 - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nT3BVdnI2VURvendNMXNON1lEY1hQME9KZ1FpSnNlX0dnRnlWNXljZ2F1bEhIelFPNnJmOUh4WVJfOEVGWWZwTHBEeENCckJFb3ZfdW02S1lYT1JoODlfX2RVbjVFbWc?oc=5"
+    },
+    {
+      "title": "미국 증시 강세에도 하락 출발…5,100대서 등락 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGWVhCdW5UWnBrZlNldC1pdXhVYUVDaVlCUkJHXzE0SXZUNWxoRlNtVXJOeEM5WHp2SXJJTEdpRmhtOTJVbkdRdnBhb2FiaC1vaVYyUDJjckRVWkQyWk1oaXJnb0pDcTg?oc=5"
+    },
+    {
+      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
+    },
+    {
+      "title": "[글로벌 경제 이슈] 연준, 기준금리 0.25P↑…내년에도 두 차례 인상 시사 - 중소기업뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZbFRiRHBPclVkeDd3Q0p4ZFBiZVczM2VBOS1JVWNrMXZzbUtUYzN0OWYwREJ1d3JRNjdwX0V3SEtiQ0ZfODgza0VSZnZpb0owR1g3ajJWREdXMWhtOUZWRlpQdUF2czhqRTFPUWtB?oc=5"
+    }
+  ]
+}
