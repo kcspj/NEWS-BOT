@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-18",
-  "title": "☀️ AI 경제 브리핑",
+  "date": "2026-12-19",
+  "title": "☀️ 주말 AI 경제 브리핑",
   "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
   "market": {
-    "나스닥100": "27,406.29 ▲4.39%",
-    "S&P500": "7,196.60 ▲3.19%",
-    "다우존스": "48,973.79 ▲2.21%",
-    "코스피": "5,218.24 ▲1.25%",
-    "코스닥": "753.76 ▲1.39%",
-    "원/달러": "1,338.97 ▼1.05%",
-    "달러인덱스": "106.01 ▼0.58%",
-    "미국채10년": "4.97 ▲1.55%",
-    "VIX(공포)": "20.38 ▼14.26%",
-    "금": "3,715.50 ▲2.11%",
-    "WTI유가": "80.61 ▲2.90%"
+    "나스닥100": "27,826.76 ▲1.53%",
+    "S&P500": "7,301.33 ▲1.46%",
+    "다우존스": "49,574.60 ▲1.23%",
+    "코스피": "5,150.48 ▼0.06%",
+    "코스닥": "746.92 ▲0.47%",
+    "원/달러": "1,347.00 ▲0.61%",
+    "달러인덱스": "106.44 ▲0.37%",
+    "미국채10년": "4.98 ▲0.16%",
+    "VIX(공포)": "17.39 ▼14.67%",
+    "금": "3,675.10 ▼1.59%",
+    "WTI유가": "81.05 ▼0.56%"
   },
   "links": [
     {
-      "title": "SK하이닉스 담고 삼성전자 던졌다…초고수, 22% 뛴 다우데이타도 정리[주식 초고수는 지금]",
-      "url": "https://www.mk.co.kr/news/stock/12237546"
+      "title": "고3도 거리로 나와...대구서 국회까지 360km ‘曺탄핵 규탄’ 대장정",
+      "url": "https://www.mk.co.kr/news/politics/12238349"
     },
     {
-      "title": "“직무 맞춤형 교육”…IPARK현산, 공정거래 CP 평가 4년 연속 AA등급",
-      "url": "https://www.mk.co.kr/news/realestate/12237544"
+      "title": "“강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출",
+      "url": "https://www.mk.co.kr/news/economy/12238348"
     },
     {
-      "title": "[미국증시] 사상 최대 옵션 만기…반도체 랠리 시험대 - 자본시장뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MU1dwYXNpV3RGY2dTWV9tWVNsUG5OSFVxb0FHWVNJOGRoQTNaTDJrZkoxa0FYZWZ5OE1TeUlIYTVSOF85RFZhMmlJUksxNXh4VDE2aFVEMEZkZV9sSThNNkVoMHB5MnZB?oc=5"
+      "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍 - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nT3BVdnI2VURvendNMXNON1lEY1hQME9KZ1FpSnNlX0dnRnlWNXljZ2F1bEhIelFPNnJmOUh4WVJfOEVGWWZwTHBEeENCckJFb3ZfdW02S1lYT1JoODlfX2RVbjVFbWc?oc=5"
     },
     {
-      "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5"
+      "title": "미국 증시 강세에도 하락 출발…5,100대서 등락 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGWVhCdW5UWnBrZlNldC1pdXhVYUVDaVlCUkJHXzE0SXZUNWxoRlNtVXJOeEM5WHp2SXJJTEdpRmhtOTJVbkdRdnBhb2FiaC1vaVYyUDJjckRVWkQyWk1oaXJnb0pDcTg?oc=5"
     },
     {
       "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
