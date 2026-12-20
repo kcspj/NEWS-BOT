@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-20",
+  "title": "☀️ 주말 AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 27826.76,
+      "pct": 1.53,
+      "date": "12월 18일"
+    },
+    "S&P500": {
+      "close": 7301.33,
+      "pct": 1.46,
+      "date": "12월 18일"
+    },
+    "다우존스": {
+      "close": 49574.63,
+      "pct": 1.23,
+      "date": "12월 18일"
+    },
+    "코스피": {
+      "close": 5150.48,
+      "pct": -0.06,
+      "date": "12월 18일"
+    },
+    "코스닥": {
+      "close": 746.92,
+      "pct": 0.47,
+      "date": "12월 18일"
+    },
+    "원/달러": {
+      "close": 1347.0,
+      "pct": 0.61,
+      "date": "12월 20일"
+    },
+    "달러인덱스": {
+      "close": 106.29,
+      "pct": 0.23,
+      "date": "12월 18일"
+    },
+    "미국채10년": {
+      "close": 4.98,
+      "pct": 0.16,
+      "date": "12월 18일"
+    },
+    "VIX(공포)": {
+      "close": 17.39,
+      "pct": -14.67,
+      "date": "12월 18일"
+    },
+    "금": {
+      "close": 3677.9,
+      "pct": -1.52,
+      "date": "12월 18일"
+    },
+    "WTI유가": {
+      "close": 81.25,
+      "pct": -0.32,
+      "date": "12월 18일"
+    }
+  },
+  "links": [
+    {
+      "title": "李대통령이 트럼프에 선물한 골프채 ‘이 기업’이 만들었다",
+      "url": "https://www.mk.co.kr/news/business/12238557"
+    },
+    {
+      "title": "조희대탄핵 국회 대리인단 9명 출범…‘친여 편향’은 부담",
+      "url": "https://www.mk.co.kr/news/society/12238556"
+    },
+    {
+      "title": "[미국 증시·주간 투자전략] 나스닥 5.5% 반등, AI 반도체 위기는 끝났을까? 금리와 기업 실적이 보내는 경고 - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHJmYklnejFzTEFSN3F0ZXJqNTREaEtzQkdMX3RONUt4WGJXd2kzNktEY3c1d2RUeEpIaGxMRXRyelNVQ2JaNnZFLVhiNjBPb1hoV1pSUndoQTZscWVXeG8zeS05UkFvUmlDeXVfZTJaTmVmOHZYSDdPYllZRGIzSS1jLVRacGJPbEZEdjdyTUFCQQ?oc=5"
+    },
+    {
+      "title": "미국 증시 강세에도 하락 출발…5,100대서 등락 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGWVhCdW5UWnBrZlNldC1pdXhVYUVDaVlCUkJHXzE0SXZUNWxoRlNtVXJOeEM5WHp2SXJJTEdpRmhtOTJVbkdRdnBhb2FiaC1vaVYyUDJjckRVWkQyWk1oaXJnb0pDcTg?oc=5"
+    },
+    {
+      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
+    },
+    {
+      "title": "외환 전망｜1340원대 환율, 美 연속 금리인상 시험대 - OBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMY0FpSVJNbDFTVWx6cEpuS2ppLVBvanFUQUZHNTlidFM2Vjk4ZkJHaXp5cWwyMlhuMVlZZ051OWtyUDYzSDlGSjl4TXU0bkRKSVdEVVR4S2lqYXVNbkFRbmRJX1B1MVBsZmc?oc=5"
+    }
+  ]
+}
