@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "title": "☀️ 주말 AI 경제 브리핑",
   "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
   "market": {
     "나스닥100": "27,826.76 ▲1.53%",
     "S&P500": "7,301.33 ▲1.46%",
-    "다우존스": "49,574.60 ▲1.23%",
+    "다우존스": "49,574.63 ▲1.23%",
     "코스피": "5,150.48 ▼0.06%",
     "코스닥": "746.92 ▲0.47%",
     "원/달러": "1,347.00 ▲0.61%",
-    "달러인덱스": "106.44 ▲0.37%",
+    "달러인덱스": "106.29 ▲0.23%",
     "미국채10년": "4.98 ▲0.16%",
     "VIX(공포)": "17.39 ▼14.67%",
-    "금": "3,675.10 ▼1.59%",
-    "WTI유가": "81.05 ▼0.56%"
+    "금": "3,677.90 ▼1.52%",
+    "WTI유가": "81.25 ▼0.32%"
   },
   "links": [
     {
-      "title": "고3도 거리로 나와...대구서 국회까지 360km ‘曺탄핵 규탄’ 대장정",
-      "url": "https://www.mk.co.kr/news/politics/12238349"
+      "title": "李대통령이 트럼프에 선물한 골프채 ‘이 기업’이 만들었다",
+      "url": "https://www.mk.co.kr/news/business/12238557"
     },
     {
-      "title": "“강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출",
-      "url": "https://www.mk.co.kr/news/economy/12238348"
+      "title": "조희대탄핵 국회 대리인단 9명 출범…‘친여 편향’은 부담",
+      "url": "https://www.mk.co.kr/news/society/12238556"
     },
     {
-      "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍 - 한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nT3BVdnI2VURvendNMXNON1lEY1hQME9KZ1FpSnNlX0dnRnlWNXljZ2F1bEhIelFPNnJmOUh4WVJfOEVGWWZwTHBEeENCckJFb3ZfdW02S1lYT1JoODlfX2RVbjVFbWc?oc=5"
+      "title": "[미국 증시·주간 투자전략] 나스닥 5.5% 반등, AI 반도체 위기는 끝났을까? 금리와 기업 실적이 보내는 경고 - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHJmYklnejFzTEFSN3F0ZXJqNTREaEtzQkdMX3RONUt4WGJXd2kzNktEY3c1d2RUeEpIaGxMRXRyelNVQ2JaNnZFLVhiNjBPb1hoV1pSUndoQTZscWVXeG8zeS05UkFvUmlDeXVfZTJaTmVmOHZYSDdPYllZRGIzSS1jLVRacGJPbEZEdjdyTUFCQQ?oc=5"
     },
     {
       "title": "미국 증시 강세에도 하락 출발…5,100대서 등락 - 연합뉴스TV",
@@ -37,8 +37,8 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
     },
     {
-      "title": "[글로벌 경제 이슈] 연준, 기준금리 0.25P↑…내년에도 두 차례 인상 시사 - 중소기업뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZbFRiRHBPclVkeDd3Q0p4ZFBiZVczM2VBOS1JVWNrMXZzbUtUYzN0OWYwREJ1d3JRNjdwX0V3SEtiQ0ZfODgza0VSZnZpb0owR1g3ajJWREdXMWhtOUZWRlpQdUF2czhqRTFPUWtB?oc=5"
+      "title": "외환 전망｜1340원대 환율, 美 연속 금리인상 시험대 - OBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMY0FpSVJNbDFTVWx6cEpuS2ppLVBvanFUQUZHNTlidFM2Vjk4ZkJHaXp5cWwyMlhuMVlZZ051OWtyUDYzSDlGSjl4TXU0bkRKSVdEVVR4S2lqYXVNbkFRbmRJX1B1MVBsZmc?oc=5"
     }
   ],
   "schedule": [
