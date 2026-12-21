@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-20",
-  "title": "☀️ 주말 AI 경제 브리핑",
+  "date": "2026-12-21",
+  "title": "☀️ AI 경제 브리핑",
   "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
   "market": {
     "나스닥100": "27,826.76 ▲1.53%",
     "S&P500": "7,301.33 ▲1.46%",
     "다우존스": "49,574.63 ▲1.23%",
-    "코스피": "5,150.48 ▼0.06%",
-    "코스닥": "746.92 ▲0.47%",
-    "원/달러": "1,347.00 ▲0.61%",
-    "달러인덱스": "106.29 ▲0.23%",
+    "코스피": "5,180.01 ▲0.57%",
+    "코스닥": "759.62 ▲1.70%",
+    "원/달러": "1,337.98 ▼0.06%",
+    "달러인덱스": "106.27 ▼0.02%",
     "미국채10년": "4.98 ▲0.16%",
     "VIX(공포)": "17.39 ▼14.67%",
-    "금": "3,677.90 ▼1.52%",
-    "WTI유가": "81.25 ▼0.32%"
+    "금": "3,704.00 ▲0.71%",
+    "WTI유가": "81.08 ▼0.21%"
   },
   "links": [
     {
-      "title": "李대통령이 트럼프에 선물한 골프채 ‘이 기업’이 만들었다",
-      "url": "https://www.mk.co.kr/news/business/12238557"
+      "title": "[MK 골든크로스 돌파종목 : 풍원정밀(371950) & 씨젠(096530)]",
+      "url": "https://www.mk.co.kr/news/stock/12239003"
     },
     {
-      "title": "조희대탄핵 국회 대리인단 9명 출범…‘친여 편향’은 부담",
-      "url": "https://www.mk.co.kr/news/society/12238556"
+      "title": "[MK시그널] 하나마이크론, 패키징 외주 확대 및 호실적 등에 주가 상승세... MK시그널 추천 후 상승률 16.86% 기록",
+      "url": "https://www.mk.co.kr/news/stock/12239002"
     },
     {
-      "title": "[미국 증시·주간 투자전략] 나스닥 5.5% 반등, AI 반도체 위기는 끝났을까? 금리와 기업 실적이 보내는 경고 - 네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHJmYklnejFzTEFSN3F0ZXJqNTREaEtzQkdMX3RONUt4WGJXd2kzNktEY3c1d2RUeEpIaGxMRXRyelNVQ2JaNnZFLVhiNjBPb1hoV1pSUndoQTZscWVXeG8zeS05UkFvUmlDeXVfZTJaTmVmOHZYSDdPYllZRGIzSS1jLVRacGJPbEZEdjdyTUFCQQ?oc=5"
+      "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNmZJOXdWQmZPQnViVUJrcDZqWGRlMUlsVGNCdGdDdTBuR3R1ZlAtLUZuWEd5NldRTm5BNTlZbkFpM19sTHgtbl9kVkc3N2dPZ3JKcXdxT3lyVVHSAWBBVV95cUxORGFiS1ZSRF8xRWFvWkthbUE1X2lkNUNlc29rbDk0NmJLS2R5MF9EN3lzTWUzZEhaV0p1UXV2U3pVRGk0ZVdpWGF3ZzlzZjQtQjJqTEM2dm91M2VRMk9JNEs?oc=5"
     },
     {
-      "title": "미국 증시 강세에도 하락 출발…5,100대서 등락 - 연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGWVhCdW5UWnBrZlNldC1pdXhVYUVDaVlCUkJHXzE0SXZUNWxoRlNtVXJOeEM5WHp2SXJJTEdpRmhtOTJVbkdRdnBhb2FiaC1vaVYyUDJjckRVWkQyWk1oaXJnb0pDcTg?oc=5"
+      "title": "미국 증시, 4년 만에 산타랠리 올까? - 데일리바이트",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QVzc0ZFpaQ1hidldWME5INHZPRVNwZmszNFE5LVIxaTNRN0dHMk84SWwzM2hDbzFDZ1Q0OUlXNEVtX0QyUXZyeVZ4WS00cFdER3ZPQmE5OUlfVFNJRHdnT2pWcHNwUkFLU1gxcFEzV2tIVWotRThwdlM0b2tLcWc?oc=5"
     },
     {
       "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
     },
     {
-      "title": "외환 전망｜1340원대 환율, 美 연속 금리인상 시험대 - OBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMY0FpSVJNbDFTVWx6cEpuS2ppLVBvanFUQUZHNTlidFM2Vjk4ZkJHaXp5cWwyMlhuMVlZZ051OWtyUDYzSDlGSjl4TXU0bkRKSVdEVVR4S2lqYXVNbkFRbmRJX1B1MVBsZmc?oc=5"
+      "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다 - 네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXNFM4YU1ZX1VZdG5KRUdMZFUwblR6bU91MVdqQjJhMHc4UUxWMWJvTmRIZTltWVY1QTN4c1RGOU42SmhKWVQxeWpyR1dYcDg0X3c?oc=5"
     }
   ],
   "schedule": [
