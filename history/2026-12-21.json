@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-21",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 27826.76,
+      "pct": 1.53,
+      "date": "12월 18일"
+    },
+    "S&P500": {
+      "close": 7301.33,
+      "pct": 1.46,
+      "date": "12월 18일"
+    },
+    "다우존스": {
+      "close": 49574.63,
+      "pct": 1.23,
+      "date": "12월 18일"
+    },
+    "코스피": {
+      "close": 5180.01,
+      "pct": 0.57,
+      "date": "12월 18일"
+    },
+    "코스닥": {
+      "close": 759.62,
+      "pct": 1.7,
+      "date": "12월 18일"
+    },
+    "원/달러": {
+      "close": 1337.98,
+      "pct": -0.06,
+      "date": "12월 21일"
+    },
+    "달러인덱스": {
+      "close": 106.27,
+      "pct": -0.02,
+      "date": "12월 21일"
+    },
+    "미국채10년": {
+      "close": 4.98,
+      "pct": 0.16,
+      "date": "12월 18일"
+    },
+    "VIX(공포)": {
+      "close": 17.39,
+      "pct": -14.67,
+      "date": "12월 18일"
+    },
+    "금": {
+      "close": 3704.0,
+      "pct": 0.71,
+      "date": "12월 21일"
+    },
+    "WTI유가": {
+      "close": 81.08,
+      "pct": -0.21,
+      "date": "12월 21일"
+    }
+  },
+  "links": [
+    {
+      "title": "[MK 골든크로스 돌파종목 : 풍원정밀(371950) & 씨젠(096530)]",
+      "url": "https://www.mk.co.kr/news/stock/12239003"
+    },
+    {
+      "title": "[MK시그널] 하나마이크론, 패키징 외주 확대 및 호실적 등에 주가 상승세... MK시그널 추천 후 상승률 16.86% 기록",
+      "url": "https://www.mk.co.kr/news/stock/12239002"
+    },
+    {
+      "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNmZJOXdWQmZPQnViVUJrcDZqWGRlMUlsVGNCdGdDdTBuR3R1ZlAtLUZuWEd5NldRTm5BNTlZbkFpM19sTHgtbl9kVkc3N2dPZ3JKcXdxT3lyVVHSAWBBVV95cUxORGFiS1ZSRF8xRWFvWkthbUE1X2lkNUNlc29rbDk0NmJLS2R5MF9EN3lzTWUzZEhaV0p1UXV2U3pVRGk0ZVdpWGF3ZzlzZjQtQjJqTEM2dm91M2VRMk9JNEs?oc=5"
+    },
+    {
+      "title": "미국 증시, 4년 만에 산타랠리 올까? - 데일리바이트",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QVzc0ZFpaQ1hidldWME5INHZPRVNwZmszNFE5LVIxaTNRN0dHMk84SWwzM2hDbzFDZ1Q0OUlXNEVtX0QyUXZyeVZ4WS00cFdER3ZPQmE5OUlfVFNJRHdnT2pWcHNwUkFLU1gxcFEzV2tIVWotRThwdlM0b2tLcWc?oc=5"
+    },
+    {
+      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
+    },
+    {
+      "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다 - 네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXNFM4YU1ZX1VZdG5KRUdMZFUwblR6bU91MVdqQjJhMHc4UUxWMWJvTmRIZTltWVY1QTN4c1RGOU42SmhKWVQxeWpyR1dYcDg0X3c?oc=5"
+    }
+  ]
+}
