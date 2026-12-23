@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-23",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 27528.26,
+      "pct": -1.33,
+      "date": "12월 22일"
+    },
+    "S&P500": {
+      "close": 7318.07,
+      "pct": -0.42,
+      "date": "12월 22일"
+    },
+    "다우존스": {
+      "close": 49781.23,
+      "pct": -0.04,
+      "date": "12월 22일"
+    },
+    "코스피": {
+      "close": 5209.17,
+      "pct": 0.69,
+      "date": "12월 22일"
+    },
+    "코스닥": {
+      "close": 735.46,
+      "pct": -1.18,
+      "date": "12월 22일"
+    },
+    "원/달러": {
+      "close": 1337.98,
+      "pct": 0.49,
+      "date": "12월 23일"
+    },
+    "달러인덱스": {
+      "close": 106.16,
+      "pct": 0.0,
+      "date": "12월 23일"
+    },
+    "미국채10년": {
+      "close": 5.01,
+      "pct": 0.02,
+      "date": "12월 22일"
+    },
+    "VIX(공포)": {
+      "close": 17.35,
+      "pct": 2.06,
+      "date": "12월 22일"
+    },
+    "금": {
+      "close": 3609.3,
+      "pct": 0.06,
+      "date": "12월 23일"
+    },
+    "WTI유가": {
+      "close": 84.24,
+      "pct": -0.12,
+      "date": "12월 23일"
+    }
+  },
+  "links": [
+    {
+      "title": "“장병들의 쾌적한 환경 위해”…호반그룹, 육군 3군단에 후원 물품 전달",
+      "url": "https://www.mk.co.kr/news/realestate/12241065"
+    },
+    {
+      "title": "초록 커튼 앞 종 당기니 와인 한 잔…성수에 열린 하정우의 ‘가든 파티’",
+      "url": "https://www.mk.co.kr/news/business/12241064"
+    },
+    {
+      "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 - 뉴스토마토",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5"
+    },
+    {
+      "title": "[미국증시] 中 빅테크 인텔로 선회…200만개 구매 약속 - 자본시장뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1RkZtNF85Y2UtZmlHd0g2WEkwcDFKLTNsQy13S21DYWY0VkE3Yk1wV3FhQ0RyQTRlN2NkVUhfaHdGNGJSMGVJRkd2Ry12UVlON3RYdDV2Tkhac2l5a0NXODFxaS1PVTlr?oc=5"
+    },
+    {
+      "title": "MUFG \"연준, 중립적 수준보다 더 긴축적…경제에 역풍\" - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CRDBVcV8zQjVzUU5vU3RBNmFBZi14YTlNYVhwQUowYWFpRmlCYW1Hb2ZuVndUaXJEQm9wRDZTUG9iZWNFX2Exb25mN3hWOXlFdmNJZFFiMGEteXlUSzBQQm04SUVOdEVGbGwzNjZqZWtjQQ?oc=5"
+    },
+    {
+      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
+    }
+  ]
+}
