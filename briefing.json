@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "title": "☀️ AI 경제 브리핑",
   "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
   "market": {
-    "나스닥100": "27,897.92 ▲0.26%",
-    "S&P500": "7,349.16 ▲0.66%",
-    "다우존스": "49,799.83 ▲0.45%",
-    "코스피": "5,203.01 ▼1.65%",
-    "코스닥": "748.00 ▼1.47%",
-    "원/달러": "1,339.18 ▼0.24%",
-    "달러인덱스": "106.26 ▲0.09%",
-    "미국채10년": "5.01 ▲0.62%",
-    "VIX(공포)": "17.00 ▼2.24%",
-    "금": "3,632.20 ▼1.24%",
-    "WTI유가": "81.59 ▲0.42%"
+    "나스닥100": "27,528.26 ▼1.33%",
+    "S&P500": "7,318.07 ▼0.42%",
+    "다우존스": "49,781.23 ▼0.04%",
+    "코스피": "5,209.17 ▲0.69%",
+    "코스닥": "735.46 ▼1.18%",
+    "원/달러": "1,337.98 ▲0.49%",
+    "달러인덱스": "106.16 ▲0.00%",
+    "미국채10년": "5.01 ▲0.02%",
+    "VIX(공포)": "17.35 ▲2.06%",
+    "금": "3,609.30 ▲0.06%",
+    "WTI유가": "84.24 ▼0.12%"
   },
   "links": [
     {
-      "title": "“호갱 탈출, 비결은 비교”…‘정보 비대칭 해결사’ 티맵, 신차 장기렌트 서비스 출시",
-      "url": "https://www.mk.co.kr/news/business/12240176"
+      "title": "“장병들의 쾌적한 환경 위해”…호반그룹, 육군 3군단에 후원 물품 전달",
+      "url": "https://www.mk.co.kr/news/realestate/12241065"
     },
     {
-      "title": "“경복궁 잡상은 자금성 것, 가봉은 가방 추천”…‘모두의 AI’ 엉뚱 답변",
-      "url": "https://www.mk.co.kr/news/it/12240175"
+      "title": "초록 커튼 앞 종 당기니 와인 한 잔…성수에 열린 하정우의 ‘가든 파티’",
+      "url": "https://www.mk.co.kr/news/business/12241064"
     },
     {
-      "title": "[미국증시] S&P500 강세론 부활…6600선 추락 경고 - 자본시장뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Dc1hmeFJUeTRtS0hmcm9GNzhQYmt4UHloQ2dSS0Y1ZE1XLWZFaFJiOEtFSnN0X2JyRzlKWlVZSUJzdTlxT2RhWWEtcHlTLXVmb2c1RWY2RTZpWndSRDkwbkthM2hPb3Zq?oc=5"
+      "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 - 뉴스토마토",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5"
     },
     {
-      "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\" - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5"
+      "title": "[미국증시] 中 빅테크 인텔로 선회…200만개 구매 약속 - 자본시장뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1RkZtNF85Y2UtZmlHd0g2WEkwcDFKLTNsQy13S21DYWY0VkE3Yk1wV3FhQ0RyQTRlN2NkVUhfaHdGNGJSMGVJRkd2Ry12UVlON3RYdDV2Tkhac2l5a0NXODFxaS1PVTlr?oc=5"
     },
     {
-      "title": "“연준은 잘못된 싸움 중 … 금리 올라도 AI인프라는 순항한다” - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CQ2RyNElQRVBYZWNHVDNKMnlWNXQzVVJLcElGZVltbUZtTU42TzE1VEhXTmVJS25zM0hYX2V2N1hDLVRhczVjNGNOWTZxUXBSSEE?oc=5"
+      "title": "MUFG \"연준, 중립적 수준보다 더 긴축적…경제에 역풍\" - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CRDBVcV8zQjVzUU5vU3RBNmFBZi14YTlNYVhwQUowYWFpRmlCYW1Hb2ZuVndUaXJEQm9wRDZTUG9iZWNFX2Exb25mN3hWOXlFdmNJZFFiMGEteXlUSzBQQm04SUVOdEVGbGwzNjZqZWtjQQ?oc=5"
     },
     {
       "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
