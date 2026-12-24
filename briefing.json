@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "title": "☀️ AI 경제 브리핑",
   "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
   "market": {
-    "나스닥100": "27,528.26 ▼1.33%",
-    "S&P500": "7,318.07 ▼0.42%",
-    "다우존스": "49,781.23 ▼0.04%",
-    "코스피": "5,209.17 ▲0.69%",
-    "코스닥": "735.46 ▼1.18%",
-    "원/달러": "1,337.98 ▲0.49%",
-    "달러인덱스": "106.16 ▲0.00%",
-    "미국채10년": "5.01 ▲0.02%",
-    "VIX(공포)": "17.35 ▲2.06%",
-    "금": "3,609.30 ▲0.06%",
-    "WTI유가": "84.24 ▼0.12%"
+    "나스닥100": "27,865.04 ▲1.22%",
+    "S&P500": "7,378.44 ▲0.82%",
+    "다우존스": "50,106.46 ▲0.65%",
+    "코스피": "5,267.33 ▲0.84%",
+    "코스닥": "738.53 ▼0.27%",
+    "원/달러": "1,335.38 ▼0.07%",
+    "달러인덱스": "106.24 ▲0.12%",
+    "미국채10년": "5.03 ▲0.34%",
+    "VIX(공포)": "15.68 ▼9.63%",
+    "금": "3,636.30 ▲0.49%",
+    "WTI유가": "81.26 ▼0.04%"
   },
   "links": [
     {
-      "title": "“장병들의 쾌적한 환경 위해”…호반그룹, 육군 3군단에 후원 물품 전달",
-      "url": "https://www.mk.co.kr/news/realestate/12241065"
+      "title": "발언하는 한병도 원내대표",
+      "url": "https://www.mk.co.kr/news/politics/12242023"
     },
     {
-      "title": "초록 커튼 앞 종 당기니 와인 한 잔…성수에 열린 하정우의 ‘가든 파티’",
-      "url": "https://www.mk.co.kr/news/business/12241064"
+      "title": "회의 입장하는 민주당 원내 지도부",
+      "url": "https://www.mk.co.kr/news/politics/12242022"
     },
     {
-      "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 - 뉴스토마토",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5"
+      "title": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수 - 자본시장뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrdDVoSHNnSGUyYTluTVdLRzNwLVJHZ19BS2tBQmtCQmJ4NE5IRmdVT3JMNXo1cGdZVkVDRlYteXhUYXRtZVRTSVdYT0ItaU42YUZYWTdUVGdHTDZKTUxMYXlGck9ZbW1m?oc=5"
     },
     {
-      "title": "[미국증시] 中 빅테크 인텔로 선회…200만개 구매 약속 - 자본시장뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1RkZtNF85Y2UtZmlHd0g2WEkwcDFKLTNsQy13S21DYWY0VkE3Yk1wV3FhQ0RyQTRlN2NkVUhfaHdGNGJSMGVJRkd2Ry12UVlON3RYdDV2Tkhac2l5a0NXODFxaS1PVTlr?oc=5"
+      "title": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세' - 베이비타임즈",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SOGlubFJ3NGlpNHp1ZFhvQVhOaUFsckZlUFlzQlhaY3JLTVpZNjUtRVdxWE9NdGM3Rk8zbWlDcFBHYTJsTTVGdFN4eDEzNFhoX0VONGpnM3VTd3UxM0JzbHlnRUg2bDNGYUt5Sw?oc=5"
     },
     {
-      "title": "MUFG \"연준, 중립적 수준보다 더 긴축적…경제에 역풍\" - KB Think",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CRDBVcV8zQjVzUU5vU3RBNmFBZi14YTlNYVhwQUowYWFpRmlCYW1Hb2ZuVndUaXJEQm9wRDZTUG9iZWNFX2Exb25mN3hWOXlFdmNJZFFiMGEteXlUSzBQQm04SUVOdEVGbGwzNjZqZWtjQQ?oc=5"
+      "title": "[국제 경제 흐름 읽기] 美연준, 가속화 물가추세에 내년초 두차례 추가 금리인상 부각 - 포커스온경제",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGZ3FJX09lcGdEV2cwblZieGROWkdCS1pLajljdHV5NDdIdm9RSjJnaHJ4cHJpdVU5aTdiTGRWNmlZODdxLWZnWU5YWFBKNV96d0NodXI5ZktWYkRnU3Fj?oc=5"
     },
     {
       "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
