@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-24",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 27865.04,
+      "pct": 1.22,
+      "date": "12월 23일"
+    },
+    "S&P500": {
+      "close": 7378.44,
+      "pct": 0.82,
+      "date": "12월 23일"
+    },
+    "다우존스": {
+      "close": 50106.46,
+      "pct": 0.65,
+      "date": "12월 23일"
+    },
+    "코스피": {
+      "close": 5267.33,
+      "pct": 0.84,
+      "date": "12월 23일"
+    },
+    "코스닥": {
+      "close": 738.53,
+      "pct": -0.27,
+      "date": "12월 23일"
+    },
+    "원/달러": {
+      "close": 1335.38,
+      "pct": -0.07,
+      "date": "12월 24일"
+    },
+    "달러인덱스": {
+      "close": 106.24,
+      "pct": 0.12,
+      "date": "12월 24일"
+    },
+    "미국채10년": {
+      "close": 5.03,
+      "pct": 0.34,
+      "date": "12월 23일"
+    },
+    "VIX(공포)": {
+      "close": 15.68,
+      "pct": -9.63,
+      "date": "12월 23일"
+    },
+    "금": {
+      "close": 3636.3,
+      "pct": 0.49,
+      "date": "12월 24일"
+    },
+    "WTI유가": {
+      "close": 81.26,
+      "pct": -0.04,
+      "date": "12월 24일"
+    }
+  },
+  "links": [
+    {
+      "title": "발언하는 한병도 원내대표",
+      "url": "https://www.mk.co.kr/news/politics/12242023"
+    },
+    {
+      "title": "회의 입장하는 민주당 원내 지도부",
+      "url": "https://www.mk.co.kr/news/politics/12242022"
+    },
+    {
+      "title": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수 - 자본시장뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrdDVoSHNnSGUyYTluTVdLRzNwLVJHZ19BS2tBQmtCQmJ4NE5IRmdVT3JMNXo1cGdZVkVDRlYteXhUYXRtZVRTSVdYT0ItaU42YUZYWTdUVGdHTDZKTUxMYXlGck9ZbW1m?oc=5"
+    },
+    {
+      "title": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세' - 베이비타임즈",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SOGlubFJ3NGlpNHp1ZFhvQVhOaUFsckZlUFlzQlhaY3JLTVpZNjUtRVdxWE9NdGM3Rk8zbWlDcFBHYTJsTTVGdFN4eDEzNFhoX0VONGpnM3VTd3UxM0JzbHlnRUg2bDNGYUt5Sw?oc=5"
+    },
+    {
+      "title": "[국제 경제 흐름 읽기] 美연준, 가속화 물가추세에 내년초 두차례 추가 금리인상 부각 - 포커스온경제",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGZ3FJX09lcGdEV2cwblZieGROWkdCS1pLajljdHV5NDdIdm9RSjJnaHJ4cHJpdVU5aTdiTGRWNmlZODdxLWZnWU5YWFBKNV96d0NodXI5ZktWYkRnU3Fj?oc=5"
+    },
+    {
+      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
+    }
+  ]
+}
