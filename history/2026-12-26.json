@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-26",
+  "title": "☀️ 주말 AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 28003.51,
+      "pct": 0.5,
+      "date": "12월 24일"
+    },
+    "S&P500": {
+      "close": 7430.93,
+      "pct": 0.71,
+      "date": "12월 24일"
+    },
+    "다우존스": {
+      "close": 50539.15,
+      "pct": 0.86,
+      "date": "12월 24일"
+    },
+    "코스피": {
+      "close": 5246.43,
+      "pct": 0.44,
+      "date": "12월 24일"
+    },
+    "코스닥": {
+      "close": 737.23,
+      "pct": -0.45,
+      "date": "12월 24일"
+    },
+    "원/달러": {
+      "close": 1332.78,
+      "pct": -0.26,
+      "date": "12월 26일"
+    },
+    "달러인덱스": {
+      "close": 106.06,
+      "pct": -0.29,
+      "date": "12월 24일"
+    },
+    "미국채10년": {
+      "close": 5.03,
+      "pct": 0.0,
+      "date": "12월 25일"
+    },
+    "VIX(공포)": {
+      "close": 14.82,
+      "pct": -5.48,
+      "date": "12월 24일"
+    },
+    "금": {
+      "close": 3646.7,
+      "pct": 0.78,
+      "date": "12월 24일"
+    },
+    "WTI유가": {
+      "close": 80.93,
+      "pct": -0.44,
+      "date": "12월 24일"
+    }
+  },
+  "links": [
+    {
+      "title": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연장에 웃었다 - 제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YaWJyel9kTklQRUdlbzlnQkF3bU12NFQ4X1RHQS15R290cVoxRDdFRWdVX2R3Nl8xMmtzcnRSSndWS0QxdU82UWhjX2U2cnFRUzEtZHppcmRMR0lzd09hSHJfZFJ3Yzg?oc=5"
+    },
+    {
+      "title": "미국 주식 20% 올라도 손해라고?…서학개미 덮친 환율 복병 - 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52c01wNHlZcGw1VGpWQXVlbHlUUEd1NElZb3FwQW1PZS1CVnBJNGd4VnNPQnhLblF5dzEyNnFEdW1Dc1IwclJTZHQ1SVFnNVA5T0pVdmpnSmZqQQ?oc=5"
+    },
+    {
+      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
+    },
+    {
+      "title": "AI가 살린 美경제…한은, 연준은 내년 초 금리 두 번 올린다 - 마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFLUpfMklfZjJfLWZaQ1E1ZmFNaE9Rbjl4Z28tRnY0VDI3bEE0c0wyaHVfVy0tOG5ZcTdDNW9mQUpNQ2V4dms3aTh6dkhWNW1YaDVXV1BlWkJ5ZjRJYTB2UTZkSFRja2M3elBnOHNnV2tMTVE?oc=5"
+    }
+  ]
+}
