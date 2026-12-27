@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": "☀️ 주말 AI 경제 브리핑",
   "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
   "market": {
@@ -13,24 +13,32 @@
     "미국채10년": "5.03 ━0.00%",
     "VIX(공포)": "14.82 ▼5.48%",
     "금": "3,646.70 ▲0.78%",
-    "WTI유가": "80.93 ▼0.44%"
+    "WTI유가": "80.63 ▼0.81%"
   },
   "links": [
     {
-      "title": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연장에 웃었다 - 제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YaWJyel9kTklQRUdlbzlnQkF3bU12NFQ4X1RHQS15R290cVoxRDdFRWdVX2R3Nl8xMmtzcnRSSndWS0QxdU82UWhjX2U2cnFRUzEtZHppcmRMR0lzd09hSHJfZFJ3Yzg?oc=5"
+      "title": "조국 “한은은 ‘서울’은행 아니다”…공공기관 떠난 자리엔 임대주택 등 제안",
+      "url": "https://www.mk.co.kr/news/politics/12243528"
     },
     {
-      "title": "미국 주식 20% 올라도 손해라고?…서학개미 덮친 환율 복병 - 경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52c01wNHlZcGw1VGpWQXVlbHlUUEd1NElZb3FwQW1PZS1CVnBJNGd4VnNPQnhLblF5dzEyNnFEdW1Dc1IwclJTZHQ1SVFnNVA5T0pVdmpnSmZqQQ?oc=5"
+      "title": "예술가 72명이 남긴 자화상…얼굴 너머의 ‘나’를 그리다",
+      "url": "https://www.mk.co.kr/news/culture/12243527"
+    },
+    {
+      "title": "[미국증시] GDP 전망 0.8%로 뚝…서비스 소비 식었다 - 자본시장뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyS09LQWFKYkw5NjR6ZkxmdVlxU1Q2V1BhV1NqZy1sSVBkak5rWHNvdDNsNW0tdS1CQ1ZqRG5DUlp0Rjg0LXZfbm9TVFlMbDJtQWtqQWszRUtocTk4Y290RVBqbjVKYXJT?oc=5"
+    },
+    {
+      "title": "[2026 증시 결산] ② 서학개미 올해 300억달러 순매수…투자 성적은? - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RXzB3dkM3SE84YzhFVWlTbGdqanNPUVYtUWRSQjBZNnlRRHZoUENvdDRTdkd5RlN0cUhWUWFfZy1PZTJfelBXdnREM0FKZmpjRHJhM2owN1VMMmvSAWBBVV95cUxQclMyWHl6R09lUUxtb1F5RW1ILWVkTnViNjlxTTJVRlhCNTJUUk5tVXhpT2pVbVNyV2FuUDNfdE1DUnI2bTYtUDFrMUh2Xy1qcExQSnd4eGhsZDFHTzZPSFg?oc=5"
+    },
+    {
+      "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5"
     },
     {
       "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
-    },
-    {
-      "title": "AI가 살린 美경제…한은, 연준은 내년 초 금리 두 번 올린다 - 마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFLUpfMklfZjJfLWZaQ1E1ZmFNaE9Rbjl4Z28tRnY0VDI3bEE0c0wyaHVfVy0tOG5ZcTdDNW9mQUpNQ2V4dms3aTh6dkhWNW1YaDVXV1BlWkJ5ZjRJYTB2UTZkSFRja2M3elBnOHNnV2tMTVE?oc=5"
     }
   ],
   "schedule": [
