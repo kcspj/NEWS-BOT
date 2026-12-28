@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-27",
-  "title": "☀️ 주말 AI 경제 브리핑",
+  "date": "2026-12-28",
+  "title": "☀️ AI 경제 브리핑",
   "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
   "market": {
     "나스닥100": "28,003.51 ▲0.50%",
     "S&P500": "7,430.93 ▲0.71%",
     "다우존스": "50,539.15 ▲0.86%",
-    "코스피": "5,246.43 ▲0.44%",
-    "코스닥": "737.23 ▼0.45%",
-    "원/달러": "1,332.78 ▼0.26%",
-    "달러인덱스": "106.06 ▼0.29%",
+    "코스피": "5,177.36 ▼1.32%",
+    "코스닥": "740.16 ▲0.40%",
+    "원/달러": "1,338.80 ▲0.19%",
+    "달러인덱스": "106.15 ▲0.09%",
     "미국채10년": "5.03 ━0.00%",
     "VIX(공포)": "14.82 ▼5.48%",
-    "금": "3,646.70 ▲0.78%",
-    "WTI유가": "80.63 ▼0.81%"
+    "금": "3,634.50 ▼0.33%",
+    "WTI유가": "80.42 ▼0.63%"
   },
   "links": [
     {
-      "title": "조국 “한은은 ‘서울’은행 아니다”…공공기관 떠난 자리엔 임대주택 등 제안",
-      "url": "https://www.mk.co.kr/news/politics/12243528"
+      "title": "‘우리 국민’과 ‘너희 국민’으로 나눠진 나라…진영에 호소하는 정치 [2026 여의섬 결산④]",
+      "url": "https://www.mk.co.kr/news/politics/12243976"
     },
     {
-      "title": "예술가 72명이 남긴 자화상…얼굴 너머의 ‘나’를 그리다",
-      "url": "https://www.mk.co.kr/news/culture/12243527"
+      "title": "[MK시그널] 애피언, 수익률 107.4% 돌파",
+      "url": "https://www.mk.co.kr/news/stock/12243975"
     },
     {
-      "title": "[미국증시] GDP 전망 0.8%로 뚝…서비스 소비 식었다 - 자본시장뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyS09LQWFKYkw5NjR6ZkxmdVlxU1Q2V1BhV1NqZy1sSVBkak5rWHNvdDNsNW0tdS1CQ1ZqRG5DUlp0Rjg0LXZfbm9TVFlMbDJtQWtqQWszRUtocTk4Y290RVBqbjVKYXJT?oc=5"
+      "title": "美증시 가치주, 성장주 이겼다…닷컴버블 이후 연간 최대폭 역전 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HS1kyRjR1SzBDMU93X3EyRHZJcjZ4dHVFWnlzTU1BeWVOLV9jWGJHWlU0WnNQc3lSeHd0dm1hVUhvcTNTUjBzaWFRNklqRFFtRHRZNXZMdWFPd1XSAWBBVV95cUxQUGttelpxNVh2ZUliZm9JNUhRRlNqUnlCTzRZTlZqOUxkc3B0VHVSMHc0YXhFMG9zTUJoMVhaM2ZRNDdqTVlBQkZGNTZSWmIybE5CME96andJZlY5RWdCbGE?oc=5"
     },
     {
-      "title": "[2026 증시 결산] ② 서학개미 올해 300억달러 순매수…투자 성적은? - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RXzB3dkM3SE84YzhFVWlTbGdqanNPUVYtUWRSQjBZNnlRRHZoUENvdDRTdkd5RlN0cUhWUWFfZy1PZTJfelBXdnREM0FKZmpjRHJhM2owN1VMMmvSAWBBVV95cUxQclMyWHl6R09lUUxtb1F5RW1ILWVkTnViNjlxTTJVRlhCNTJUUk5tVXhpT2pVbVNyV2FuUDNfdE1DUnI2bTYtUDFrMUh2Xy1qcExQSnd4eGhsZDFHTzZPSFg?oc=5"
+      "title": "12월 28일(월) 오전 브리핑(미국 증시) - 데일리바이트",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcnBpRmU4ZmVKVDRWWkxwX2JpOG1uU283ZzBCaEJnZVlwYTRCMFBnaEJ4SmpXcXdKNjl2OXhCQmNoX0dzSmtpNnFjR2duOE5mX3hvTUNETzdRRjhGbkhxbkJVNmpzR3JYcFNDZkJSRnpFd1NFYmoyYVRUN05FUmpLYnRB?oc=5"
     },
     {
       "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\" - 연합뉴스",
@@ -44,11 +44,11 @@
   "schedule": [
     {
       "time": "종일",
-      "name": "야간선물지수,나스닥선물지수 매일점검,거래량"
+      "name": "4분기 이후 새로운 랠리가능성"
     },
     {
       "time": "종일",
-      "name": "4분기 이후 새로운 랠리가능성"
+      "name": "야간선물지수,나스닥선물지수 매일점검,거래량"
     }
   ]
 }
