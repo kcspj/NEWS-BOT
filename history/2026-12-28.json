@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-28",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 28003.51,
+      "pct": 0.5,
+      "date": "12월 24일"
+    },
+    "S&P500": {
+      "close": 7430.93,
+      "pct": 0.71,
+      "date": "12월 24일"
+    },
+    "다우존스": {
+      "close": 50539.15,
+      "pct": 0.86,
+      "date": "12월 24일"
+    },
+    "코스피": {
+      "close": 5177.36,
+      "pct": -1.32,
+      "date": "12월 24일"
+    },
+    "코스닥": {
+      "close": 740.16,
+      "pct": 0.4,
+      "date": "12월 24일"
+    },
+    "원/달러": {
+      "close": 1338.8,
+      "pct": 0.19,
+      "date": "12월 28일"
+    },
+    "달러인덱스": {
+      "close": 106.15,
+      "pct": 0.09,
+      "date": "12월 28일"
+    },
+    "미국채10년": {
+      "close": 5.03,
+      "pct": 0.0,
+      "date": "12월 25일"
+    },
+    "VIX(공포)": {
+      "close": 14.82,
+      "pct": -5.48,
+      "date": "12월 24일"
+    },
+    "금": {
+      "close": 3634.5,
+      "pct": -0.33,
+      "date": "12월 28일"
+    },
+    "WTI유가": {
+      "close": 80.42,
+      "pct": -0.63,
+      "date": "12월 28일"
+    }
+  },
+  "links": [
+    {
+      "title": "‘우리 국민’과 ‘너희 국민’으로 나눠진 나라…진영에 호소하는 정치 [2026 여의섬 결산④]",
+      "url": "https://www.mk.co.kr/news/politics/12243976"
+    },
+    {
+      "title": "[MK시그널] 애피언, 수익률 107.4% 돌파",
+      "url": "https://www.mk.co.kr/news/stock/12243975"
+    },
+    {
+      "title": "美증시 가치주, 성장주 이겼다…닷컴버블 이후 연간 최대폭 역전 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HS1kyRjR1SzBDMU93X3EyRHZJcjZ4dHVFWnlzTU1BeWVOLV9jWGJHWlU0WnNQc3lSeHd0dm1hVUhvcTNTUjBzaWFRNklqRFFtRHRZNXZMdWFPd1XSAWBBVV95cUxQUGttelpxNVh2ZUliZm9JNUhRRlNqUnlCTzRZTlZqOUxkc3B0VHVSMHc0YXhFMG9zTUJoMVhaM2ZRNDdqTVlBQkZGNTZSWmIybE5CME96andJZlY5RWdCbGE?oc=5"
+    },
+    {
+      "title": "12월 28일(월) 오전 브리핑(미국 증시) - 데일리바이트",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcnBpRmU4ZmVKVDRWWkxwX2JpOG1uU283ZzBCaEJnZVlwYTRCMFBnaEJ4SmpXcXdKNjl2OXhCQmNoX0dzSmtpNnFjR2duOE5mX3hvTUNETzdRRjhGbkhxbkJVNmpzR3JYcFNDZkJSRnpFd1NFYmoyYVRUN05FUmpLYnRB?oc=5"
+    },
+    {
+      "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5"
+    },
+    {
+      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
+    }
+  ]
+}
