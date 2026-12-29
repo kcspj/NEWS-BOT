@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-29",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 27924.63,
+      "pct": -0.28,
+      "date": "12월 28일"
+    },
+    "S&P500": {
+      "close": 7418.97,
+      "pct": -0.16,
+      "date": "12월 28일"
+    },
+    "다우존스": {
+      "close": 50481.92,
+      "pct": -0.11,
+      "date": "12월 28일"
+    },
+    "코스피": {
+      "close": 5214.71,
+      "pct": 1.47,
+      "date": "12월 28일"
+    },
+    "코스닥": {
+      "close": 752.98,
+      "pct": 2.07,
+      "date": "12월 28일"
+    },
+    "원/달러": {
+      "close": 1333.28,
+      "pct": 0.0,
+      "date": "12월 29일"
+    },
+    "달러인덱스": {
+      "close": 106.46,
+      "pct": 0.06,
+      "date": "12월 29일"
+    },
+    "미국채10년": {
+      "close": 5.04,
+      "pct": 0.16,
+      "date": "12월 28일"
+    },
+    "VIX(공포)": {
+      "close": 15.43,
+      "pct": 4.12,
+      "date": "12월 28일"
+    },
+    "금": {
+      "close": 3626.5,
+      "pct": 0.65,
+      "date": "12월 29일"
+    },
+    "WTI유가": {
+      "close": 80.83,
+      "pct": 1.18,
+      "date": "12월 29일"
+    }
+  },
+  "links": [
+    {
+      "title": "국민의힘 의원총회",
+      "url": "https://www.mk.co.kr/news/politics/12244952"
+    },
+    {
+      "title": "[글로벌증시] 뉴욕 증시, 일제히 하락…’쿠바 공습’ 영향 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZcHhURkM0ZGREOEYyeEFZVHNuUHUyU0NWM0VERkVseXFyb0hvUFpuSTF2c1JMY092VXRId0I1X1ZfZm40bWx1cE1mT25aZ195TV9HNDNnN1hydXlISXJkRHFySzNTeDg?oc=5"
+    },
+    {
+      "title": "쿠바 공습에 뉴욕증시 하락, 국제유가·금값도 약세 - 네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBueEp6eU5UbzJ1UFNGUHZvR2prT0QwSWF5UW1ROFRvOUNwQlZoOUlSYnF1Nnl3UVJIakR2ZTk1ZWVZM09OclNoSnBSaE0zNDFSbTFOWURrZk4?oc=5"
+    },
+    {
+      "title": "골드만삭스 \"美 연준, 내년 1월 금리 인상…11월 인하 가능성\" - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdkVRbjg4TlJyeUI4OG9SWjRrLTg5NldSaUx1Ujg0UXNIMkhNTDBEN005cmVubXlmcFVpMDliUG9uN3RPRGVyczFIZ3pYa0ZNSnhfWDhWTnluMVJhTjNPUdIBeEFVX3lxTFA5cW9UN0IyeVMybzRNdDQtNzV2U21fMXpGZ2NXVXhHX2R1YXlENVlWZjJfTE1rX2NsblVxanpXZzVVTFRIS3lVekRGY21lcldDeGtxTGpwZDl3OExLam9HYUZJaGxNSGZudVNVSTRqWTZ2SmZGSmZMUg?oc=5"
+    },
+    {
+      "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5"
+    }
+  ]
+}
