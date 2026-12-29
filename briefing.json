@@ -1,44 +1,40 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "title": "☀️ AI 경제 브리핑",
   "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
   "market": {
-    "나스닥100": "28,003.51 ▲0.50%",
-    "S&P500": "7,430.93 ▲0.71%",
-    "다우존스": "50,539.15 ▲0.86%",
-    "코스피": "5,177.36 ▼1.32%",
-    "코스닥": "740.16 ▲0.40%",
-    "원/달러": "1,338.80 ▲0.19%",
-    "달러인덱스": "106.15 ▲0.09%",
-    "미국채10년": "5.03 ━0.00%",
-    "VIX(공포)": "14.82 ▼5.48%",
-    "금": "3,634.50 ▼0.33%",
-    "WTI유가": "80.42 ▼0.63%"
+    "나스닥100": "27,924.63 ▼0.28%",
+    "S&P500": "7,418.97 ▼0.16%",
+    "다우존스": "50,481.92 ▼0.11%",
+    "코스피": "5,214.71 ▲1.47%",
+    "코스닥": "752.98 ▲2.07%",
+    "원/달러": "1,333.28 ▲0.00%",
+    "달러인덱스": "106.46 ▲0.06%",
+    "미국채10년": "5.04 ▲0.16%",
+    "VIX(공포)": "15.43 ▲4.12%",
+    "금": "3,626.50 ▲0.65%",
+    "WTI유가": "80.83 ▲1.18%"
   },
   "links": [
     {
-      "title": "‘우리 국민’과 ‘너희 국민’으로 나눠진 나라…진영에 호소하는 정치 [2026 여의섬 결산④]",
-      "url": "https://www.mk.co.kr/news/politics/12243976"
+      "title": "국민의힘 의원총회",
+      "url": "https://www.mk.co.kr/news/politics/12244952"
     },
     {
-      "title": "[MK시그널] 애피언, 수익률 107.4% 돌파",
-      "url": "https://www.mk.co.kr/news/stock/12243975"
+      "title": "[글로벌증시] 뉴욕 증시, 일제히 하락…’쿠바 공습’ 영향 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZcHhURkM0ZGREOEYyeEFZVHNuUHUyU0NWM0VERkVseXFyb0hvUFpuSTF2c1JMY092VXRId0I1X1ZfZm40bWx1cE1mT25aZ195TV9HNDNnN1hydXlISXJkRHFySzNTeDg?oc=5"
     },
     {
-      "title": "美증시 가치주, 성장주 이겼다…닷컴버블 이후 연간 최대폭 역전 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HS1kyRjR1SzBDMU93X3EyRHZJcjZ4dHVFWnlzTU1BeWVOLV9jWGJHWlU0WnNQc3lSeHd0dm1hVUhvcTNTUjBzaWFRNklqRFFtRHRZNXZMdWFPd1XSAWBBVV95cUxQUGttelpxNVh2ZUliZm9JNUhRRlNqUnlCTzRZTlZqOUxkc3B0VHVSMHc0YXhFMG9zTUJoMVhaM2ZRNDdqTVlBQkZGNTZSWmIybE5CME96andJZlY5RWdCbGE?oc=5"
+      "title": "쿠바 공습에 뉴욕증시 하락, 국제유가·금값도 약세 - 네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBueEp6eU5UbzJ1UFNGUHZvR2prT0QwSWF5UW1ROFRvOUNwQlZoOUlSYnF1Nnl3UVJIakR2ZTk1ZWVZM09OclNoSnBSaE0zNDFSbTFOWURrZk4?oc=5"
     },
     {
-      "title": "12월 28일(월) 오전 브리핑(미국 증시) - 데일리바이트",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcnBpRmU4ZmVKVDRWWkxwX2JpOG1uU283ZzBCaEJnZVlwYTRCMFBnaEJ4SmpXcXdKNjl2OXhCQmNoX0dzSmtpNnFjR2duOE5mX3hvTUNETzdRRjhGbkhxbkJVNmpzR3JYcFNDZkJSRnpFd1NFYmoyYVRUN05FUmpLYnRB?oc=5"
+      "title": "골드만삭스 \"美 연준, 내년 1월 금리 인상…11월 인하 가능성\" - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdkVRbjg4TlJyeUI4OG9SWjRrLTg5NldSaUx1Ujg0UXNIMkhNTDBEN005cmVubXlmcFVpMDliUG9uN3RPRGVyczFIZ3pYa0ZNSnhfWDhWTnluMVJhTjNPUdIBeEFVX3lxTFA5cW9UN0IyeVMybzRNdDQtNzV2U21fMXpGZ2NXVXhHX2R1YXlENVlWZjJfTE1rX2NsblVxanpXZzVVTFRIS3lVekRGY21lcldDeGtxTGpwZDl3OExLam9HYUZJaGxNSGZudVNVSTRqWTZ2SmZGSmZMUg?oc=5"
     },
     {
       "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\" - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5"
-    },
-    {
-      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
     }
   ],
   "schedule": [
