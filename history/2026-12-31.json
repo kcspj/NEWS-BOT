@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-31",
+  "title": "☀️ AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 27555.18,
+      "pct": -0.72,
+      "date": "12월 30일"
+    },
+    "S&P500": {
+      "close": 7331.44,
+      "pct": -0.84,
+      "date": "12월 30일"
+    },
+    "다우존스": {
+      "close": 49962.51,
+      "pct": -0.98,
+      "date": "12월 30일"
+    },
+    "코스피": {
+      "close": 5177.8,
+      "pct": -1.16,
+      "date": "12월 30일"
+    },
+    "코스닥": {
+      "close": 779.11,
+      "pct": 2.27,
+      "date": "12월 30일"
+    },
+    "원/달러": {
+      "close": 1333.08,
+      "pct": 0.19,
+      "date": "12월 31일"
+    },
+    "달러인덱스": {
+      "close": 107.0,
+      "pct": 0.18,
+      "date": "12월 31일"
+    },
+    "미국채10년": {
+      "close": 5.06,
+      "pct": -0.16,
+      "date": "12월 30일"
+    },
+    "VIX(공포)": {
+      "close": 16.82,
+      "pct": 8.17,
+      "date": "12월 30일"
+    },
+    "금": {
+      "close": 3521.6,
+      "pct": -1.2,
+      "date": "12월 31일"
+    },
+    "WTI유가": {
+      "close": 77.74,
+      "pct": -1.51,
+      "date": "12월 31일"
+    }
+  },
+  "links": [
+    {
+      "title": "임기철 GIST 총장 “새로운 과학기술 영역 열고 신산업 이끌자”",
+      "url": "https://www.mk.co.kr/news/society/12246772"
+    },
+    {
+      "title": "“자녀에게 이왕 물려줄 돈, 더 불려볼까”…유진證, 증여 특화 상품 출시",
+      "url": "https://www.mk.co.kr/news/stock/12246771"
+    },
+    {
+      "title": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요? - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUxvU2ZzbWMzWFEwV242azBLNGstT2g4R2tCbTVCeF9nZ20tOXdNQlJmUzdxdDEzOG9hSmdYRnQtalRxTk5yNkdjTDdxRUZpVENEVVhrNXhQeVlNcTY2Q04xRXVjTlRfQ0pVSHlDUHpKQzFnNktWS2FTYXdSN1M1dklXTGR5b0MtVTJLTm5JTFc?oc=5"
+    },
+    {
+      "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBocjJiTWFkcUhjMDVmTXdrOTFKTS05LWlzWlhYNzZWQlhaTXZhN0JfNkJaS0djTGpNTjF6ZzZUSlZhS3JpMW1JMXU4WERGSVhRT1dYRHpGc2xsRU3SAWBBVV95cUxOX09MU2pWdE5CLWo4T3IxeVo0eTJBdlh0dVJ4TTNrYV9qUDNOZUw2d0NuLWRCdjRzbmhwQS02czR3Q1BjZ3FscWxQNTlrSFpBMnQxdDhQOXlMOXNTZU9TbjA?oc=5"
+    },
+    {
+      "title": "연준 \"금리 더 올린다\"…다우 5만선 붕괴, 새해 첫 장 시험대 - 일간투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3bHdERkotTWRZYjl6QVZaajFsUjVqQVhGX2xsMlB3bHl0d2Y2MWp4cjBjT1N1ZWZfXy1qeWxrMlpWbHhmc09UZlpEWlNlaEkxOXh6cUNUM3dlYmxnYUlRbmZhYVFVVk5vcjZ3?oc=5"
+    },
+    {
+      "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측] - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKQ3FiSzc1djV4U3ItX3ZOS2pBVS1oeDM3eUdkZU1BU1RSQzI0TDk4UTBxZkIzOWxLY0gxVGNNQmJMLXI2WllGTjB3Zi1mR3V4U1AxQg?oc=5"
+    }
+  ]
+}
