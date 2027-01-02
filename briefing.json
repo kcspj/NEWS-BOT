@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-31",
-  "title": "☀️ AI 경제 브리핑",
+  "date": "2027-01-02",
+  "title": "☀️ 주말 AI 경제 브리핑",
   "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
   "market": {
-    "나스닥100": "27,555.18 ▼0.72%",
-    "S&P500": "7,331.44 ▼0.84%",
-    "다우존스": "49,962.51 ▼0.98%",
+    "나스닥100": "27,264.36 ▼1.06%",
+    "S&P500": "7,265.61 ▼0.90%",
+    "다우존스": "49,520.78 ▼0.88%",
     "코스피": "5,177.80 ▼1.16%",
     "코스닥": "779.11 ▲2.27%",
-    "원/달러": "1,333.08 ▲0.19%",
-    "달러인덱스": "107.00 ▲0.18%",
-    "미국채10년": "5.06 ▼0.16%",
-    "VIX(공포)": "16.82 ▲8.17%",
-    "금": "3,521.60 ▼1.20%",
-    "WTI유가": "77.74 ▼1.51%"
+    "원/달러": "1,326.80 ▼0.51%",
+    "달러인덱스": "107.44 ▲0.41%",
+    "미국채10년": "5.20 ▲2.85%",
+    "VIX(공포)": "17.69 ▲5.17%",
+    "금": "3,596.70 ▲1.79%",
+    "WTI유가": "80.87 ▲5.91%"
   },
   "links": [
     {
-      "title": "임기철 GIST 총장 “새로운 과학기술 영역 열고 신산업 이끌자”",
-      "url": "https://www.mk.co.kr/news/society/12246772"
+      "title": "이스라엘 국방 수뇌부 “외교적 노력 소진…대이란 군사작전 불가피”",
+      "url": "https://www.mk.co.kr/news/world/12247999"
     },
     {
-      "title": "“자녀에게 이왕 물려줄 돈, 더 불려볼까”…유진證, 증여 특화 상품 출시",
-      "url": "https://www.mk.co.kr/news/stock/12246771"
+      "title": "“미사일·드론 공격, 8개월여만 전면전”…이란, 중동 곳곳 대대적 보복",
+      "url": "https://www.mk.co.kr/news/world/12247997"
     },
     {
-      "title": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요? - 네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUxvU2ZzbWMzWFEwV242azBLNGstT2g4R2tCbTVCeF9nZ20tOXdNQlJmUzdxdDEzOG9hSmdYRnQtalRxTk5yNkdjTDdxRUZpVENEVVhrNXhQeVlNcTY2Q04xRXVjTlRfQ0pVSHlDUHpKQzFnNktWS2FTYXdSN1M1dklXTGR5b0MtVTJLTm5JTFc?oc=5"
+      "title": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어” - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW1XSWUwc3VyeHFLcXVNZWIyNlF6Vm83UUxFeEt2QzRDSEhMcEJUM05tV1FKWF9DWi11UWl0MG1fTGNDTFdkandpQVhDYnpqdzJDRGMzM0haV0o3cUxCa3FHekJobndfSjlFX19XWDhTVFN3QlA1QVkxVDY3TGlyY2xSZERRNWRkUXFZ?oc=5"
     },
     {
-      "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\" - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBocjJiTWFkcUhjMDVmTXdrOTFKTS05LWlzWlhYNzZWQlhaTXZhN0JfNkJaS0djTGpNTjF6ZzZUSlZhS3JpMW1JMXU4WERGSVhRT1dYRHpGc2xsRU3SAWBBVV95cUxOX09MU2pWdE5CLWo4T3IxeVo0eTJBdlh0dVJ4TTNrYV9qUDNOZUw2d0NuLWRCdjRzbmhwQS02czR3Q1BjZ3FscWxQNTlrSFpBMnQxdDhQOXlMOXNTZU9TbjA?oc=5"
+      "title": "AI·반도체주 반등에 다시 살아난 미국 증시 - 네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QR29LemJEaGM4eWVPX3ZWZUxRMjNHc1pQTEVQQXRoQ0otSDlqMWdmdkNMQ0xvZGFvcmExTkc5QUNicWtjRWd1RWRmcnlhTHhYZHEzSHVPZ0Q?oc=5"
     },
     {
-      "title": "연준 \"금리 더 올린다\"…다우 5만선 붕괴, 새해 첫 장 시험대 - 일간투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3bHdERkotTWRZYjl6QVZaajFsUjVqQVhGX2xsMlB3bHl0d2Y2MWp4cjBjT1N1ZWZfXy1qeWxrMlpWbHhmc09UZlpEWlNlaEkxOXh6cUNUM3dlYmxnYUlRbmZhYVFVVk5vcjZ3?oc=5"
+      "title": "“금리 내린다더니 오히려 올린다고?”…2027년 월가가 맞은 연준의 반전 - 미디어원",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjUzeWZ1a3BOUlpVTUQ1UE9Xdlh3SGJoNk16U2hQUkkxNVVEbVVlLWJZSDllT2dGcUJkRFM2VDl2VmNWZjFhS28tTVRaQTNLWkNmQV9XQ24zX1dNV2pGNXRYOS1ZM0pVVnEzSTdXUGFZSFJ6VzhUWld3QzZfeDM0VzA1TXpxODFW?oc=5"
     },
     {
-      "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측] - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKQ3FiSzc1djV4U3ItX3ZOS2pBVS1oeDM3eUdkZU1BU1RSQzI0TDk4UTBxZkIzOWxLY0gxVGNNQmJMLXI2WllGTjB3Zi1mR3V4U1AxQg?oc=5"
+      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
     }
   ],
   "schedule": [
     {
       "time": "종일",
-      "name": "4분기 이후 새로운 랠리가능성"
+      "name": "야간선물지수,나스닥선물지수 매일점검,거래량"
     },
     {
       "time": "종일",
-      "name": "야간선물지수,나스닥선물지수 매일점검,거래량"
+      "name": "4분기 이후 새로운 랠리가능성"
     }
   ]
 }
