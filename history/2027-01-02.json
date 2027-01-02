@@ -1,0 +1,88 @@
+{
+  "date": "2027-01-02",
+  "title": "☀️ 주말 AI 경제 브리핑",
+  "content": "⚠️ AI 분석을 가져오지 못했습니다. (일시적으로 AI 서버가 혼잡합니다)",
+  "market_raw": {
+    "나스닥100": {
+      "close": 27264.36,
+      "pct": -1.06,
+      "date": "12월 31일"
+    },
+    "S&P500": {
+      "close": 7265.61,
+      "pct": -0.9,
+      "date": "12월 31일"
+    },
+    "다우존스": {
+      "close": 49520.78,
+      "pct": -0.88,
+      "date": "12월 31일"
+    },
+    "코스피": {
+      "close": 5177.8,
+      "pct": -1.16,
+      "date": "12월 31일"
+    },
+    "코스닥": {
+      "close": 779.11,
+      "pct": 2.27,
+      "date": "12월 31일"
+    },
+    "원/달러": {
+      "close": 1326.8,
+      "pct": -0.51,
+      "date": "01월 02일"
+    },
+    "달러인덱스": {
+      "close": 107.44,
+      "pct": 0.41,
+      "date": "12월 31일"
+    },
+    "미국채10년": {
+      "close": 5.2,
+      "pct": 2.85,
+      "date": "12월 31일"
+    },
+    "VIX(공포)": {
+      "close": 17.69,
+      "pct": 5.17,
+      "date": "12월 31일"
+    },
+    "금": {
+      "close": 3596.7,
+      "pct": 1.79,
+      "date": "12월 31일"
+    },
+    "WTI유가": {
+      "close": 80.87,
+      "pct": 5.91,
+      "date": "12월 31일"
+    }
+  },
+  "links": [
+    {
+      "title": "이스라엘 국방 수뇌부 “외교적 노력 소진…대이란 군사작전 불가피”",
+      "url": "https://www.mk.co.kr/news/world/12247999"
+    },
+    {
+      "title": "“미사일·드론 공격, 8개월여만 전면전”…이란, 중동 곳곳 대대적 보복",
+      "url": "https://www.mk.co.kr/news/world/12247997"
+    },
+    {
+      "title": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어” - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW1XSWUwc3VyeHFLcXVNZWIyNlF6Vm83UUxFeEt2QzRDSEhMcEJUM05tV1FKWF9DWi11UWl0MG1fTGNDTFdkandpQVhDYnpqdzJDRGMzM0haV0o3cUxCa3FHekJobndfSjlFX19XWDhTVFN3QlA1QVkxVDY3TGlyY2xSZERRNWRkUXFZ?oc=5"
+    },
+    {
+      "title": "AI·반도체주 반등에 다시 살아난 미국 증시 - 네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QR29LemJEaGM4eWVPX3ZWZUxRMjNHc1pQTEVQQXRoQ0otSDlqMWdmdkNMQ0xvZGFvcmExTkc5QUNicWtjRWd1RWRmcnlhTHhYZHEzSHVPZ0Q?oc=5"
+    },
+    {
+      "title": "“금리 내린다더니 오히려 올린다고?”…2027년 월가가 맞은 연준의 반전 - 미디어원",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjUzeWZ1a3BOUlpVTUQ1UE9Xdlh3SGJoNk16U2hQUkkxNVVEbVVlLWJZSDllT2dGcUJkRFM2VDl2VmNWZjFhS28tTVRaQTNLWkNmQV9XQ24zX1dNV2pGNXRYOS1ZM0pVVnEzSTdXUGFZSFJ6VzhUWld3QzZfeDM0VzA1TXpxODFW?oc=5"
+    },
+    {
+      "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5"
+    }
+  ]
+}
